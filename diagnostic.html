@@ -218,6 +218,17 @@ footer{text-align:center;padding:36px 24px;color:#8899a4;font-size:.85rem;border
     <a href="https://deltaseven.io" target="_blank">Learn about 1-on-1 tutoring &rarr;</a>
   </div>
 
+  <div class="report-download" id="report-download" style="display:none">
+    <div style="text-align:center;margin:32px 0;padding:24px;background:#f0f7fa;border-radius:12px;border:1px solid #d1ecf1">
+      <h4 style="color:#1a3a4a;margin-bottom:8px">Save Your Results</h4>
+      <p style="font-size:.9rem;color:#555;margin-bottom:16px">Download a PDF report to share with your tutor for a personalized study plan.</p>
+      <div style="margin-bottom:14px">
+        <input type="text" id="student-name" placeholder="Your name (optional)" style="padding:10px 16px;border:2px solid #e2e8f0;border-radius:8px;font-size:.95rem;font-family:inherit;width:260px;max-width:90%;text-align:center;transition:border-color .2s" onfocus="this.style.borderColor='#1a3a4a'" onblur="this.style.borderColor='#e2e8f0'">
+      </div>
+      <button onclick="downloadReport()" style="padding:12px 32px;background:linear-gradient(135deg,#1a3a4a,#2d6a7a);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;font-family:inherit;cursor:pointer;transition:all .25s;letter-spacing:.3px" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 16px rgba(26,58,74,.25)'" onmouseout="this.style.transform='';this.style.boxShadow=''">&#128196; Download Report as PDF</button>
+    </div>
+  </div>
+
   <div class="actions">
     <a href="index.html" class="btn-primary">Practice Tests</a>
     <button class="btn-secondary" onclick="retake()">Retake Diagnostic</button>
@@ -440,6 +451,9 @@ function showResults(pct,correct,total,catScores){
     topCard.innerHTML='<h4>&#10003; Strong across the board</h4><p>You scored well in every category. Use the study plan to build speed, then retake the diagnostic to confirm.</p>';
     recsEl.insertBefore(topCard,recsEl.firstChild);
   }
+
+  // Show report download section
+  document.getElementById('report-download').style.display='block';
 }
 
 function retake(){
@@ -452,6 +466,7 @@ function retake(){
   document.getElementById('timer').textContent='35:00';
   document.getElementById('timer').className='timer';
   document.getElementById('submit-btn').style.display='';
+  document.getElementById('report-download').style.display='none';
   document.getElementById('answered').textContent='0';
   document.getElementById('progress-fill').style.width='0%';
 
@@ -466,6 +481,173 @@ function retake(){
   });
 
   window.scrollTo(0,0);
+}
+
+function downloadReport(){
+  var s=document.createElement('script');
+  s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js';
+  s.onload=function(){generatePDF()};
+  document.head.appendChild(s);
+}
+
+function generatePDF(){
+  var jsPDF=window.jspdf.jsPDF;
+  var doc=new jsPDF({unit:'mm',format:'letter'});
+  var w=doc.internal.pageSize.getWidth();
+  var margin=20;
+  var cw=w-margin*2;
+  var y=20;
+
+  var studentName=document.getElementById('student-name').value.trim()||'Student';
+  var result=JSON.parse(localStorage.getItem('actdiag_latest')||'{}');
+  if(!result.score&&result.score!==0){alert('No diagnostic results found.');return;}
+
+  var dateStr=new Date(result.date).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+
+  // Header bar
+  doc.setFillColor(26,58,74);
+  doc.rect(0,0,w,38,'F');
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(22);
+  doc.setFont('helvetica','bold');
+  doc.text('ACT Math Diagnostic Report',margin,18);
+  doc.setFontSize(11);
+  doc.setFont('helvetica','normal');
+  doc.text('studyforact.online',margin,27);
+  doc.setFontSize(10);
+  doc.text(dateStr,w-margin,27,{align:'right'});
+  y=48;
+
+  // Student info
+  doc.setTextColor(26,58,74);
+  doc.setFontSize(13);
+  doc.setFont('helvetica','bold');
+  doc.text('Student: '+studentName,margin,y);
+  y+=12;
+
+  // Overall score box
+  var pct=result.score;
+  var est='';
+  if(pct>=90)est='33–36';else if(pct>=80)est='28–32';else if(pct>=70)est='24–27';else if(pct>=60)est='20–23';else if(pct>=50)est='16–19';else if(pct>=40)est='13–15';else est='Below 13';
+
+  doc.setFillColor(240,247,250);
+  doc.setDrawColor(209,236,241);
+  doc.roundedRect(margin,y,cw,28,3,3,'FD');
+
+  doc.setFontSize(28);
+  doc.setFont('helvetica','bold');
+  if(pct>=70)doc.setTextColor(40,167,69);else if(pct>=50)doc.setTextColor(230,168,23);else doc.setTextColor(220,53,69);
+  doc.text(pct+'%',margin+10,y+14);
+
+  doc.setFontSize(11);
+  doc.setTextColor(85,85,85);
+  doc.setFont('helvetica','normal');
+  doc.text(result.correct+' of '+result.total+' correct',margin+10,y+22);
+
+  doc.setFontSize(13);
+  doc.setTextColor(26,58,74);
+  doc.setFont('helvetica','bold');
+  doc.text('Est. ACT Score: '+est,w-margin-10,y+14,{align:'right'});
+  y+=38;
+
+  // Category breakdown
+  doc.setFontSize(14);
+  doc.setTextColor(26,58,74);
+  doc.setFont('helvetica','bold');
+  doc.text('Score by Category',margin,y);
+  y+=10;
+
+  var catNames={algebra:'Algebra',functions:'Functions',geometry:'Geometry',statistics:'Statistics & Probability','number-quantity':'Number & Quantity'};
+  var cats=result.categories;
+  var weakList=[];
+
+  Object.keys(cats).forEach(function(key){
+    var c=cats[key];
+    var cpct=c.pct;
+    var label=catNames[key]||key;
+
+    // Label
+    doc.setFontSize(11);
+    doc.setFont('helvetica','normal');
+    doc.setTextColor(45,55,72);
+    doc.text(label,margin,y+5);
+
+    // Bar background
+    var barX=margin+58;
+    var barW=cw-80;
+    doc.setFillColor(226,232,240);
+    doc.roundedRect(barX,y,barW,8,2,2,'F');
+
+    // Bar fill
+    var fillW=Math.max(barW*(cpct/100),2);
+    if(cpct>=67)doc.setFillColor(40,167,69);else if(cpct>=50)doc.setFillColor(230,168,23);else doc.setFillColor(220,53,69);
+    doc.roundedRect(barX,y,fillW,8,2,2,'F');
+
+    // Score text
+    doc.setFontSize(11);
+    doc.setFont('helvetica','bold');
+    if(cpct>=67)doc.setTextColor(40,167,69);else if(cpct>=50)doc.setTextColor(230,168,23);else doc.setTextColor(220,53,69);
+    doc.text(c.correct+'/'+c.total,w-margin,y+5,{align:'right'});
+
+    if(cpct<67) weakList.push({name:label,pct:cpct});
+    y+=14;
+  });
+
+  y+=6;
+
+  // Weak areas summary
+  if(weakList.length>0){
+    doc.setFillColor(255,243,243);
+    doc.setDrawColor(220,53,69);
+    var boxH=12+weakList.length*8;
+    doc.roundedRect(margin,y,cw,boxH,3,3,'FD');
+
+    doc.setFontSize(12);
+    doc.setFont('helvetica','bold');
+    doc.setTextColor(220,53,69);
+    doc.text('Areas to Focus On',margin+8,y+8);
+
+    doc.setFontSize(10);
+    doc.setFont('helvetica','normal');
+    doc.setTextColor(100,30,30);
+    weakList.sort(function(a,b){return a.pct-b.pct});
+    weakList.forEach(function(w,i){
+      doc.text('•  '+w.name+' ('+w.pct+'%)',margin+8,y+16+i*8);
+    });
+    y+=boxH+10;
+  } else {
+    doc.setFillColor(240,255,240);
+    doc.setDrawColor(40,167,69);
+    doc.roundedRect(margin,y,cw,16,3,3,'FD');
+    doc.setFontSize(12);
+    doc.setFont('helvetica','bold');
+    doc.setTextColor(40,167,69);
+    doc.text('✓  Strong across all categories',margin+8,y+10);
+    y+=26;
+  }
+
+  // Tutor CTA
+  y+=4;
+  doc.setFillColor(240,247,250);
+  doc.setDrawColor(26,58,74);
+  doc.roundedRect(margin,y,cw,22,3,3,'FD');
+  doc.setFontSize(11);
+  doc.setFont('helvetica','bold');
+  doc.setTextColor(26,58,74);
+  doc.text('Want help with these areas?',margin+8,y+9);
+  doc.setFontSize(10);
+  doc.setFont('helvetica','normal');
+  doc.setTextColor(85,85,85);
+  doc.text('Share this report with your tutor at deltaseven.io for a personalized study plan.',margin+8,y+17);
+
+  // Footer
+  doc.setFontSize(8);
+  doc.setTextColor(136,153,164);
+  doc.text('Generated by studyforact.online • DELTASEVEN Tutoring',w/2,doc.internal.pageSize.getHeight()-10,{align:'center'});
+
+  // Save
+  var safeName=studentName.replace(/[^a-zA-Z0-9]/g,'-').toLowerCase();
+  doc.save('act-diagnostic-'+safeName+'.pdf');
 }
 </script>
 </body></html>
