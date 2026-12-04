@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "q1",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "If x2\u2013 x\u2013 2 > 0, which of the following is the solution set for x?",
+    "choices": [
+      "x> \u20131",
+      "x> 2",
+      "\u20131 < x < 2",
+      "x< \u20131 or x> 2",
+      "No solutions are possible."
+    ],
+    "answer": "J",
+    "explanation": "J. Begin by treating the inequality x2\u2013 x\u2013 2 > 0 as if it were an equation. Factor to find the zeros: x2\u2013 x\u2013 2  =  0 (x+ 1)(x\u2013 2)  =  0 x =  \u20131 and x =  2 The graph of this function is a parabola that crosses the x-axis at \u20131 and 2. This graph is concave up because the coefficient of the x2term (that is, a) is positive. The parabola dips below the x-axis when \u20131 < x < 2, so these values do not satisfy the equation. Therefore, the correct answer is Choice (J). (If you doubt this answer, note that when x =  0, x2\u2013 x\u2013 2  =  \u20132, which is less than 0. So 0 is notin the solution set.)"
+  },
+  {
+    "id": "q2",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "On his first day working out, Anthony did 30 push-ups. On each successive day, he did exactly 3 more push-ups than on the previous day. After completing his push-ups on the 30th day, how many push-ups had he completed on all 30 days?",
+    "choices": [
+      "fewer than 500",
+      "between 500 and 1,000",
+      "between 1,000 and 1,500",
+      "between 1,500 and 2,000",
+      "more than 2,000"
+    ],
+    "answer": "K",
+    "explanation": "K. Anthony completed 30 push-ups the first day, 33 the second day, 36 the third day, and so on. Make a chart as follows: 1 2 3 4 5 . . . 10 . . . 15 . . . 20 . . . 25 . . . 30 30 33 36 39 42 57 72 87 102 117 To save time adding all these numbers, notice that the total of the first and 30th numbers is 30 + 117  =  147. This total is the same for the 2nd and 29th, the 3rd and 28th, and so on all the way to the 15th and 16th. Therefore, you have 15 pairings of days on which Anthony completed 147 pushups. You can simply multiply to find the total: 147 \u00d715  =  2,205."
+  },
+  {
+    "id": "q3",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "One route along flat terrain from Hermansville to Melville is to drive straight north from Hermansville for 120 miles to Jamestown, then, at Jamestown, to drive straight west for 80 miles to Melville. If a straight, flat road existed between Hermansville and Melville, approximately how many miles long would it be?",
+    "choices": [
+      "200",
+      "144",
+      "100",
+      "98",
+      "40"
+    ],
+    "answer": "G",
+    "explanation": "The correct answer is G. The easiest way to solve this problem is to draw a picture similar to the one below. Since the route heads straight north from Hermansville for 120 miles to Jamestown, and then straight west for 80 miles to Melville, the turn at Jamestown creates a right angle. If a straight, flat road existed between Hermansville and Melville, it would form the hypotenuse of a right triangle with legs 80 and 120. Using the Pythagorean Theorem (c2  =  a2 + b2), you can see that the distance of this straight route from Hermansville to Melville would be:"
+  },
+  {
+    "id": "q4",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "If b = a + 3, then (a - b)^4 = ?",
+    "choices": [
+      "81",
+      "27",
+      "-3",
+      "-27",
+      "-81"
+    ],
+    "answer": "F",
+    "explanation": "The correct answer is F. To find (a - b)<sup>4</sup> given b  =  a + 3, substitute a + 3 for b, as follows: If you get stuck on this one, you can try choosing a specific value for a, such as 2. Then b  =  5 and (a - b)<sup>4</sup>  =  (2 - 5)<sup>4</sup>  =  81. If you selected answer choice K, you might have gotten -3 for (a - b), but solved -(34) instead of (- 3)4, thus arriving at an answer of -81. Remember that when you have an even numbered exponent, you can eliminate negative answer choices."
+  },
+  {
+    "id": "q5",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "The larger of two numbers exceeds twice the smaller number by 9. The sum of twice the larger and 5 times the smaller number is 74. If a is the smaller number, which equation below determines the correct value of a?",
+    "choices": [
+      "5(2a + 9) + 2a = 74",
+      "5(2a - 9) + 2a = 74",
+      "(4a + 9) + 5a = 74",
+      "2(2a + 9) + 5a = 74",
+      "2(2a - 9) + 5a = 74"
+    ],
+    "answer": "D",
+    "explanation": "The correct answer is D. To solve this problem, first convert the information given into its mathematical equivalent, as follows (use b to represent the larger number): The larger of two numbers exceeds twice the smaller number by nine: b  =  2a + 9 The sum of twice the larger and five times the smaller number is 74: 2b + 5a  =  74 Now, simply substitute the value of b into the second equation in order to solve for a: 2(2a + 9) + 5a  =  74"
+  },
+  {
+    "id": "q6",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "Noreen recently took a job helping people register to vote. The job has a mandatory 10-day period of probation during which her success rate is strictly monitored. On her first day, she registered 30 people. Then, for each of the next 9 days, she registered 4 more people than she did on the previous day. How many people did she register altogether during her probationary period?",
+    "choices": [
+      "300",
+      "340",
+      "480",
+      "560",
+      "600"
+    ],
+    "answer": "H",
+    "explanation": "H. Jot down how many people Noreen registered on each day: 30 34 38 42 46 50 54 58 62 66 To save time adding all these numbers, notice that the total of the first and 10th numbers is 30 + 66  =  96. This total is the same for the 2nd and 9th, the 3rd and 8th, the 4th and 7th, and the 5th and 6th. Therefore, you have five pairings of days on which Noreen registered 96 people. You can simply multiply to find the total: 96 \u00d75  =  480"
+  },
+  {
+    "id": "q7",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "Two values of m satisfy the equation |5m\u2013 11| \u2013 3m= 9. What is the result when you multiply these two values together?",
+    "choices": [
+      "2.5",
+      "2.75",
+      "3.2",
+      "3.75",
+      "4.25"
+    ],
+    "answer": "F",
+    "explanation": "F. To begin, isolate the absolute value on one side of the equation: |5m\u2013 11| \u2013 3m =  9 |5m\u2013 11|  =  9 + 3m Next, split the equation into two separate equations and remove the absolute value bars: 5m\u2013 11  =  9 + 3m 5m\u2013 11  =  \u2013(9 + 3m) Solve both equations for m: 5m =  20 + 3m5m\u2013 11  =  \u20139 \u2013 3m 2m =  20 5m =  2 \u2013 3m m =  10 8m =  2 m =  0.25 The product of these two values is 10 \u00d70.25  =  2.5."
+  },
+  {
+    "id": "q8",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "If n^x \u00b7 n^8 = n^24 and (n^6)^y = n^18, what is the value of x + y?",
+    "choices": [
+      "7",
+      "9",
+      "12",
+      "19",
+      "27"
+    ],
+    "answer": "D",
+    "explanation": "The correct answer is D. To solve this problem, remember that, when multiplying the same base number raised to any power, add the exponents. Thus, if nx \u00b7 n8  =  n24, x + 8  =  24, and x equals 16. Also, remember that, when raising an exponential expression to a power, multiply the exponent and power. So in (n6)y  =  n18, 6y  =  18, and y  =  3. Therefore, x + y  =  16 + 3, or 19."
+  },
+  {
+    "id": "q9",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "For all m and n, (3m + n)(m^2 - n) = ?",
+    "choices": [
+      "3m^3 + 2m^2 - 2n",
+      "m^3 - 2n^2",
+      "2m^2 - n - n^2",
+      "3m^2 + 3mn - 2n^2",
+      "3m^3 - 3mn + m^2n - n^2"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. Since this problem requires you to multiply two binomials, you can utilize the FOIL (First, Outside, Inside, Last) method to multiply the expressions. First: (3m)(m2)  =  3m3 Outside: (3m)(-n)  =  -3mn Inside: (n)(m2)  =  m2n Last: (n)(-n)  =  -n2 Finally, add all these terms up to come up with your final answer. (3m + n)(m2 - n)  =  3m3 - 3mn + m2n -n2."
+  },
+  {
+    "id": "q10",
+    "category": "algebra",
+    "difficulty": "easy",
+    "text": "Rebecca is trying to schedule volunteers to help at a school carnival. There are 5 one-hour shifts to be filled by 5 different volunteers. If each shift must have one and only one volunteer, how many different arrangements can the schedule have?",
+    "choices": [
+      "5",
+      "20",
+      "25",
+      "50",
+      "120"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. Think of each shift as a spot to be filled: __\u00d7__\u00d7__\u00d7__\u00d7__. In each spot there are only a certain number of available workers. For example, the first spot can have any of the 5 volunteers working, leaving 4 possible workers for the next shift, and so on. Therefore, the number of possible arrangements of volunteers is 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1  =  5!, or 120."
+  },
+  {
+    "id": "q11",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "Paulette, Quentin, and Rosie each donated money to a charity. Paulette gave as much money as Quentin and Rosie gave together. If Quentin had given three times more than he gave, he would have given $40 more than Paulette. And if Rosie had given $20 less, she would have given half as much as Paulette. How much did Paulette give?",
+    "choices": [
+      "$80",
+      "$120",
+      "$160",
+      "$200",
+      "$240"
+    ],
+    "answer": "D",
+    "explanation": "D. Let p,q,and requal the amounts that Paulette, Quentin, and Rosie gave, respectively. Then you can set up the following three equations: p =  q+ r 3q =  p+ 40 2(r\u2013 20)  =  p Simplify the third equation p =  q+ r 3q =  p+ 40 2r\u2013 40  =  p Substitute q+ rfor pinto the second and third equations: 3q =  q+ r+ 40 2r\u2013 40  =  q+ r Simplify both equations: 2q =  r+ 40 r\u2013 40  =  q Now substitute r\u2013 40 for qinto the equation 2q =  r+ 40 and solve for r: 2(r\u2013 40)  =  r+ 40 2r\u2013 80  =  r+ 40 r\u2013 80  =  40 r =  120 Substitute 120 for rin the equation 2r\u2013 40  =  pand solve for p: 2(120) \u2013 40  =  p 240 \u2013 40  =  p 200  =  p"
+  },
+  {
+    "id": "q12",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "The ratio of adults to girls to boys on a class field trip was 1:4:5. If the trip included 6 more boys than girls, how many adults were with the group?",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": "C",
+    "explanation": "C. The ratio of girls to boys was 4 to 5, so write the ratio like this: If you let g equal the number of girls on the trip, you know that the number of boys was g + 6. Plug these values into the ratio: Cross-multiply and solve for g: 5g  =  4(g+ 6) 5g =  4g+ 24 g =  24 So now you know that 24 girls went on the field trip, and you\u2019re ready to find the number of adults. The ratio of adults to girls was 1:4. That is, the number of adults was the number of girls, so you know that 6 adults attended the field trip."
+  },
+  {
+    "id": "q13",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "Annette took 10 minutes to walk around a rectangular field. The length of the field is 4 times its width. How long would it take Annette to walk the width of the field?",
+    "choices": [
+      "1 minute",
+      "2 minutes",
+      "3 minutes",
+      "4 minutes",
+      "5 minutes"
+    ],
+    "answer": "A",
+    "explanation": "A. If you let wequal the amount of time it took Annette to walk across the width of the field, then 4wequals the time she took to walk the length. Annette walked around the perimeter of the field in 10 minutes, so plug these values into the equation for the perimeter of a rectangle: P =  2l+ 2w 10 minutes  =  2(4w) + 2w Simplify the right side of the equation: 10 minutes  =  8w+ 2w 10 minutes  =  10w Divide both sides by 10: 1 minute  =  w So Annette would take 1 minute to walk across the width of the field."
+  },
+  {
+    "id": "q14",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "Ansgar is writing a novel. He writes seven days a week. On each of those days he writes for at least 4 hours but never more than 8 hours. Last week, he wrote for exactly 46 hours. What is the maximum number of days on which he could have written for 8 hours?",
+    "choices": [
+      "2 days",
+      "3 days",
+      "4 days",
+      "5 days",
+      "6 days"
+    ],
+    "answer": "C",
+    "explanation": "C. Ansgar writes for at least 4 hours a day, so in 7 days he writes for at least 28 hours (because 4 \u00d77  =  28). On any day that he wrote for 8 hours, he would have written for an additional 4 hours over the minimum. Thus, the week he wrote 46 hours, he wrote for an extra 18 hours (because 46 \u2013 28  =  18). As a result, he could have written for an additional 4 hours on no more than 4 different days. For example, here\u2019s one possible schedule: Day 1 Day 2 Day 3 Day 4 Day 5 Day 6 Day 7 Total 8 8 8 8 6 4 4 46"
+  },
+  {
+    "id": "q15",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "A computer repair person charges $50.00 per hour, plus an additional mileage fee. The charge for mileage varies directly with the square root of the number of miles traveled. If one hour plus 25 miles traveled costs $140.00, what is the total amount charged for one hour plus 36 miles traveled?",
+    "choices": [
+      "$218.00",
+      "$196.92",
+      "$179.60",
+      "$158.00",
+      "$143.60"
+    ],
+    "answer": "J",
+    "explanation": "The correct answer is J. You are given that a computer repair person charges $50.00 per hour, plus an additional mileage fee which varies directly with the square root of the number of miles traveled. Therefore, the total fee can be expressed as , where h is the number of hours worked, m is the number of miles traveled, and k is some constant. Since one hour plus 25 miles traveled costs $140, . Since 140  =  50 + 5k, k  =  18. The total amount charged for one hour plus 36 miles traveled is ."
+  },
+  {
+    "id": "q16",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "The bowling league selects its 4 officers by first selecting the president, then the vice president, then the secretary, then the treasurer. If there are 40 bowlers who are eligible to hold office and no member can hold more than one office, which of the following gives the number of different possible results of the election?",
+    "choices": [
+      "37^4",
+      "39^4",
+      "40^4",
+      "39 \u00d7 38 \u00d7 37 \u00d7 36",
+      "40 \u00d7 39 \u00d7 38 \u00d7 37"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. To solve this problem, multiply the number of possibilities in each officer position. Since the league selects its 4 officers by first selecting the president, then the vice president, then the secretary, then the treasurer, there are 40 possibilities for president, 39 possibilities for vice president, 38 possibilities for secretary, and 37 possibilities for treasurer. The total number of different possibilities for the election is therefore 40 \u00d7 39 \u00d7 38 \u00d7 37."
+  },
+  {
+    "id": "q17",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "Doug, who runs track for his high school, was challenged to a race by his younger brother, Matt. Matt started running first, and Doug didn\u2019t start running until Matt had finished a quarter-mile lap on the school track. Doug passed Matt as they both finished their sixth lap. If both boys ran at a constant speed, with Doug running 2 miles an hour faster than Matt, what was Matt\u2019s speed?",
+    "choices": [
+      "10.5 miles per hour",
+      "10 miles per hour",
+      "9 miles per hour",
+      "8 miles per hour",
+      "7.5 miles per hour"
+    ],
+    "answer": "G",
+    "explanation": "G.Doug runs 2 miles an hour faster than Matt, so let Matt\u2019s speed equal xmiles per hour. Then Doug\u2019s speed equals x + 2 miles per hour. Each lap is one-quarter of a mile, so Doug runs 1.5 miles in the time it takes Matt to run 1.25 miles. Place this information in a chart: The two boys took the same amount of time from the time Doug started, so make an equation by setting the two times in the chart equal to each other, and then solve for x: So Matt ran at 10 miles per hour."
+  },
+  {
+    "id": "q18",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "A shoe store charges $39 for a certain type of sneaker. This price is 30% more than the amount it costs the shoe store to buy one pair of these sneakers. At an end-of-the-year sale, sales associates can purchase any remaining sneakers at 20% off the shoe store's cost. How much would it cost an employee to purchase a pair of sneakers of this type during the sale (excluding sales tax)?",
+    "choices": [
+      "$31.20",
+      "$25.00",
+      "$24.00",
+      "$21.84",
+      "$19.50"
+    ],
+    "answer": "H",
+    "explanation": "The correct answer is H. To solve this problem, recognize that the $39 price of the sneakers is 30 percent more than the amount it costs the store to purchase one pair of the sneakers. This can be represented as 130%, or 1.3. Thus, the price that the store pays for the sneakers is $39/1.3, or $30. At the end of the year sales associates get 20% off of this $30 price, therefore paying 80% of the price the shoe store pays. The cost to the employees is $30 \u00d7 0.80, or $24."
+  },
+  {
+    "id": "q19",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "If x = 3 is 1 solution for the equation 2x^2 - 5x - a = 0, what is the value of a?",
+    "choices": [
+      "-2",
+      "0",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. You are given that x  =  3 is one solution, which means that (x - 3) is one of the factors of 2x2 -5x -a  =  0. Since the coefficient of the x2\u2013term is 2, you can set up the other factors as follows: (2x + ________)(x - 3) The x terms must equal -5, so apply the FOIL method to find the missing term: -6x + _______x  =  -5x -6x + x  =  -5x; the missing term must be 1. Use FOIL again to solve for a: Thus, a  =  3."
+  },
+  {
+    "id": "q20",
+    "category": "algebra",
+    "difficulty": "medium",
+    "text": "A flight instructor charges $75 per lesson, plus an additional fee for the use of his plane. The charge for the use of his plane varies directly with the cube root of the time the plane is used. If a lesson plus 27 minutes of plane usage costs $120, what is the total amount charged for a lesson involving 64 minutes of plane usage?",
+    "choices": [
+      "$195",
+      "$180",
+      "$157",
+      "$135",
+      "$60"
+    ],
+    "answer": "D",
+    "explanation": "(D) Setting up an equation for the total charge by the flight instructor gives  where C is the cost of the flight, k is the constant of variation, and t is time. Substituting 27 for time and $120 for cost yields the equation . Solving for k gives 120  =  75 + 3k \u2192 45  =  3k \u2192 k  =  15. Now that we know the constant of variation, use it along with t  =  64 to find the cost of a 64-minute lesson: ."
+  },
+  {
+    "id": "q21",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "At 10:00, Angela starts from her home and runs at a constant pace to Kathleen\u2019s house, which is exactly 2 miles away. Immediately, she and Kathleen turn around and walk back to Angela\u2019s house exactly 4 miles an hour slower than Angela ran. When they arrive at Angela\u2019s house, the time is 10:45. At what speed did Angela run?",
+    "choices": [
+      "6 miles per hour",
+      "6.5 miles per hour",
+      "7 miles per hour",
+      "7.5 miles per hour",
+      "8 miles per hour"
+    ],
+    "answer": "K",
+    "explanation": "K. If you let xbe the speed at which Angela ran, you can let x\u2013 4 be the speed at which Angela and Kathleen walked. The distance in each direction was 2 miles, and the total time was 45 minutes, which is of an hour. Place all of this information into a Rate-Time-Distance chart: Rate \u00d7Time  =  Distance, so, in your chart, calculate Time  =  Distance \u00f7 Rate: Adding the Time column, set up the following equation: Use x(x\u2013 4) as a common denominator on the left side of the equation to add the two fractions and simplify: Now cross-multiply and simplify again: 4(4x \u2013 8)  =  3(x2\u2013 4x) 16x\u2013 32  =  3x2\u2013 12x 0  =  3x2\u2013 28x+ 32 Solve the resulting quadratic equation for xusing either factoring or the quadratic formula (I use factoring): (3x\u2013 4)(x\u2013 8)  =  0 3x\u2013 4  =  0 x\u2013 8  =  0 The first equation solves for x as a number that\u2019s less than 4 (), which isn\u2019t correct in the context of the question because their speed on the way back would be negative. The seco[TRUNCATED]"
+  },
+  {
+    "id": "q22",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "Bette's 2 pieces of bacon and 1 egg cost $2.10. Jed's 3 pieces of bacon and 2 eggs cost $3.45. How much does 1 egg cost?",
+    "choices": [
+      "45 cents",
+      "50 cents",
+      "60 cents",
+      "70 cents",
+      "75 cents"
+    ],
+    "answer": "C",
+    "explanation": "(C) We can use the problem to set up 2 equations. Let B  =  the cost of a strip of bacon and E  =  the cost of one egg. The first sentence yields the equation 2B + E  =  $2.10. The second sentence yields the equation 3B + 2E  =  $3.45. Solving the first equation for E yields E  =  2.10 \u2013 2B. Substituting 2.10 \u2013 2B into the second equation for E yields 3B + 2(2.10 \u2013 2B)  =  3.45. Solving this equation for B gives B  =  $0.75. However, the question asks for the price of an egg, so plugging 0.75 into the first equation for B and solving for E gives E  =  .60 or 60 cents."
+  },
+  {
+    "id": "q23",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "If 7x+ 4y= 18 and 3x+ y= \u20133, what is the value of x+ y?",
+    "choices": [
+      "9",
+      "11",
+      "12",
+      "14",
+      "15"
+    ],
+    "answer": "F",
+    "explanation": "F. To solve, you want to multiply each equation by a number so that one of the two variables ends up with the same coefficient in both equations. The easiest way to do so is to multiply every term in 3x+ y =  \u20133 by 4, and then subtract one equation from the other: Next, solve for x: \u20136  =  x Finally, plug \u20136 for xinto one of the original equations and solve: 3x+ y =  \u20133 3(\u20136) + y =  \u20133 \u201318 + y =  \u20133 y =  15 Now you know that x + y  =  \u20136 + 15  =  9."
+  },
+  {
+    "id": "q24",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "If pq= 3, then p3q4+ p4q5=",
+    "choices": [
+      "12q",
+      "7p+ 9q",
+      "12p+ 20q",
+      "96p",
+      "108q"
+    ],
+    "answer": "E",
+    "explanation": "E. To begin, notice that the first term of p3q4+ p4q5contains (pq)<sup>3</sup>multiplied by an extra q,and the second term contains (pq)<sup>4</sup>multiplied by an extra q.As a result, you can factor those values out of each respective term to simplify: p3q4+ p4q5 =  (pq)<sup>3</sup>q + (pq)<sup>4</sup>q Now you can substitute 3 for pqand simplify:  =  (3)<sup>3</sup>q + (3)<sup>4</sup>q  =  27q + 81q  =  108q"
+  },
+  {
+    "id": "q25",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "Let x = 2y + 3z - 5. What happens to the value of x if the value of y decreases by 1 and the value of z increases by 2?",
+    "choices": [
+      "It decreases by 2",
+      "It is unchanged",
+      "It increases by 1",
+      "It increases by 2",
+      "It increases by 4"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. You are given that x  =  2y + 3z -5. If the value of y decreases by 1, then the new value of y is y - 1; if the value of z increases by 2, then the new value of z is z + 2. Substitute these values into the original equation to see the effects of the changes on the value of x: Therefore, x now equals 2y + 3z - 1, which is 4 more than 2y + 3z - 5."
+  },
+  {
+    "id": "q26",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "In a certain budget, 30% of the money goes toward housing costs, and, of that portion, 20% goes toward rent. If the amount of money that goes toward rent is $630, what is the total amount of the budget?",
+    "choices": [
+      "$1,680",
+      "$2,100",
+      "$4,095",
+      "$7,560",
+      "$10,500"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. To solve this problem, first set the total amount of the budget equal to b. Housing costs are equal to 30 percent of b, or .3b. Of this portion, 20 percent, or .2, goes toward rent. Therefore, rent, r, is equal to .2(.3b), or .06b. You are given that rent, r, equals $630, so now you can set up an equation and solve for b, as follows:"
+  },
+  {
+    "id": "q27",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "If the equation x2+ mx+ n= 0 has two solutions, x = k and x = 2k, what is the value of mn in terms of k?",
+    "choices": [
+      "2k2",
+      "\u20132k2",
+      "\u20132k3",
+      "6k3",
+      "\u20136k3"
+    ],
+    "answer": "E",
+    "explanation": "E. Given that the equation x2+ mx+ n =  0 has two solutions, x  =  kand x  =  2k,you can work backward to build the original equation. Here\u2019s how: x =  kx =  2k x\u2013 k =  0 x\u2013 2k =  0 Now take the two equations and combine them: (x\u2013 k)(x\u2013 2k)  =  0 x2\u2013 2kx\u2013 kx + 2k2 =  0 x2\u2013 3kx + 2k2 =  0 As you can see, m =  \u20133kand n  =  2k2, so mn =  \u20136k3."
+  },
+  {
+    "id": "q28",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "For all values, x, y, and z, if x \u2264 y and y \u2264 z, which of the following CANNOT be true? I. x = zII. x > zIII. x < z",
+    "choices": [
+      "I only",
+      "II only",
+      "III only",
+      "I and II only",
+      "I, II, and III"
+    ],
+    "answer": "G",
+    "explanation": "The correct answer is G. You are given that x \u2264 y and y \u2264 z. If x  =  y and y  =  z, then x  =  z could be true. Eliminate answer choices F, J, and K, which show that Roman Numeral I (x  =  z) is NOT true. If x < y and y < z, then x < z could be true. But x > z could not be true in either case. So only II CANNOT be true, answer choice G."
+  },
+  {
+    "id": "q29",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "Which of the following lines has the same graph as the line 2x - y = 12?",
+    "choices": [
+      "6x + 3y = 36",
+      "4x + 2y = 24",
+      "4x - 2y = 12",
+      "4x - 4y = 24",
+      "-6x + 3y = -36"
+    ],
+    "answer": "K",
+    "explanation": "(K) \u20136x + 3y  =  \u201336 is (\u20133) times 2x \u2013 y  =  12. If an equation is a nonzero multiple of another equation, their graphs are equal. Another way would be to put 2x \u2013 y  =  12 in slope-intercept form y  =  2x \u2013 12. We now know the slope is 2 and the y-intercept is (\u201312). Then \u20136x + 3y  =  \u201336 ? 3y  =  6x \u2013 36 and y  =  2x \u2013 12."
+  },
+  {
+    "id": "q30",
+    "category": "algebra",
+    "difficulty": "hard",
+    "text": "A certain watch costs $100, and a certain pearl necklace costs $300. If the cost of the watch increases by 5% and the cost of the pearl necklace decreases by 10%, what will be the sum of their new costs?",
+    "choices": [
+      "$375",
+      "$385",
+      "$395",
+      "$405",
+      "$415"
+    ],
+    "answer": "A",
+    "explanation": "(A) The watch increases by 5%, which is an increase of 100 \u00b7 0.05  =  $5 making the new price of the watch 100 + 5  =  $105. The necklace decreases by 10%, which is a decrease of 300 \u00b7 .10  =  $30 making the new price 300 \u2013 30  =  $270. Adding these two prices together gives the sum of the costs as $105 + $270  =  $375."
+  },
+  {
+    "id": "q31",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "Anderson has a phone plan that charges a monthly rate of $50 for the first 1,000 minutes plus $0.25 for each additional minute. Which of the following functions models Anderson\u2019s plan for all m> 1,000, with m as the number of minutes per month and f(m) as the monthly charge?",
+    "choices": [
+      "f(m) = 0.25m",
+      "f(m) = 0.25m+ 50",
+      "f(m) = 0.25m\u2013 200",
+      "f(m) = 0.25m\u2013 950",
+      "f(m) = 0.25m+ 1,000"
+    ],
+    "answer": "C",
+    "explanation": "C.For m > 1,000 \u2014 that is, beyond 1,000 minutes of usage \u2014 the plan charges a usage fee based on the number of minutes used plus a flat rate of $50. With this information, you can create the following function: f(m)  =  Usage fee + 50 The usage fee is $0.25 per minute; however, the first 1,000 minutes are already paid for. So the usage fee is 0.25(m\u2013 1,000). Plug this value into the preceding function and simplify: f(m)  =  0.25(m\u2013 1,000) + 50 f(m)  =  0.25m\u2013 250 + 50 f(m)  =  0.25m\u2013 200"
+  },
+  {
+    "id": "q32",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "Let the function g be defined by g(x) = 3(x^2 - 2). When g(x) = 69, what is a possible value of 2x - 3?",
+    "choices": [
+      "-7",
+      "-5",
+      "2",
+      "5",
+      "7"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. To solve this problem, first find the values of x for which g(x)  =  69 by solving the equation 69  =  3(x2 - 2), as follows: The possible values of 2x - 3 are therefore 7 or -13, of which 7 is the only available answer choice."
+  },
+  {
+    "id": "q33",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "Two functions are defined as f(a) = 2a - 1 and g(a) = a^2 + 1. Which of the following expressions represents f(g(a))?",
+    "choices": [
+      "a^2 + 2a",
+      "2a^2 + 1",
+      "2a^2 + 2",
+      "4a^2",
+      "4a^2 - 4a + 2"
+    ],
+    "answer": "G",
+    "explanation": "The correct answer is G. This is a nested function. The key to solving this problem is to substitute the value of g(a) into f(a), as follows: f(g(a))  =  f(a2 + 1)f(a2 + 1)  =  2(a2 + 1)-1  =  2a2 + 2 - 1  =  2a2 + 1"
+  },
+  {
+    "id": "q34",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "If g(x) is a transformation that moves f(x) three units to the right and then reflects it across the x- axis, then g(x) =",
+    "choices": [
+      "f(\u2013x) + 3",
+      "f(\u2013x) \u2013 3",
+      "f(x) + 3",
+      "\u2013f(x+ 3)",
+      "\u2013f(x\u2013 3)"
+    ],
+    "answer": "E",
+    "explanation": "E. The transformation to move f(x) three units to the right is f(x\u2013 3). Then, to reflect this across the x-axis, change it to \u2013f(x\u2013 3)."
+  },
+  {
+    "id": "q35",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "If f(x) = x^2 - 2x + 4, then f (T + 2) = ?",
+    "choices": [
+      "T^2 - 2T + 4",
+      "T^2 - 2T",
+      "T^2 + 2T + 8",
+      "T^2 + 6T + 12",
+      "T^2 + 2T + 4"
+    ],
+    "answer": "D",
+    "explanation": "(D) Tripling the radius means the new radius is 3r and the new volume would be   =  27 times the volume of the original sphere."
+  },
+  {
+    "id": "q36",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "If f(x) = 7x^2 - 4x - 10, then f(-3) = ?",
+    "choices": [
+      "85",
+      "65",
+      "41",
+      "-1",
+      "-61"
+    ],
+    "answer": "B",
+    "explanation": "(B) f(\u20133)  =  7(\u20133)<sup>2</sup> \u2013 4(\u20133) \u2013 10  =  63 + 12 \u2013 10  =  65."
+  },
+  {
+    "id": "q37",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "Let f(x) = x2+ 10x+ 2. If g(x) is a transformation that moves f(x) both one unit up and one unit to the right, then g(x) =",
+    "choices": [
+      "x2+ 8x\u2013 6",
+      "x2+ 9x+ 3",
+      "x2+ 10x\u2013 6",
+      "x2+ 11x+ 3",
+      "x2+ 12x+ 6"
+    ],
+    "answer": "A",
+    "explanation": "A. The function g(x) is the transformation that moves f(x)  =  x2+ 10x+ 2 one unit up and one unit to the right. To move one unit up, add 1 to the entire function. And to move one unit to the right, substitute x\u2013 1 for xin the function. Thus g(x)  =  f(x\u2013 1) + 1 Thus, you need to substitute x\u2013 1 for xthroughout the f(x) and to add 1 to f(x): g(x)  =  (x\u2013 1)<sup>2</sup>+ 10(x\u2013 1) + 2 + 1 Now simplify:  =  (x\u2013 1)(x\u2013 1) + 10(x\u2013 1) + 2 + 1  =  x2\u2013 2x+ 1 + 10x\u2013 10 + 2 + 1  =  x2+ 8x\u2013 6"
+  },
+  {
+    "id": "q38",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "Danielle\u2019s phone plan charges her $30 per month for the first 200 minutes and then $0.10 per minute for each subsequent minute.Which of the following functions takes an input of any whole number value of x\u2265200 and outputs the value for f(x) as the amount of dollars Danielle would pay for x minutes of phone usage?",
+    "choices": [
+      "f(x) = 0.1x+ 10",
+      "f(x) = 0.1x+ 20",
+      "f(x) = 0.1x+ 30",
+      "f(x) = 0.1x+ 200",
+      "f(x) = 0.1x+ 230"
+    ],
+    "answer": "A",
+    "explanation": "A. Danielle pays $0.10 per minute, so the function includes 0.1x.However, she gets 200 minutes with her initial $30, so the input xneeds to be changed to x\u2013 200 to account for this. Therefore, the function includes 0.1(x\u2013 200). Additionally, she\u2019s charged $30, so the function is: f(x)  =  0.1(x\u2013 200) + 30 Simplify by distributing and combining to get the final function: f(x)  =  0.1x\u2013 20 + 30 f(x)  =  0.1x+ 10"
+  },
+  {
+    "id": "q39",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "Which of the following functions has a range of f(x) \u22654?",
+    "choices": [
+      "f(x) = |x+ 4|",
+      "f(x) = |x\u2013 4|",
+      "f(x) = |x+ 4| \u2013 4",
+      "f(x) = |x\u2013 4| + 4",
+      "f(x) = |x\u2013 4| \u2013 4"
+    ],
+    "answer": "J",
+    "explanation": "J. The value of a linear function inside absolute value bars can never be less than 0. Thus, a function with a range of f(x) \u22654 takes this minimum value and adds 4 to it. Therefore, f(x)  =  |x\u2013 4| + 4 can never be less than 4, so the correct answer is Choice (J)."
+  },
+  {
+    "id": "q40",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "A function f is defined by f(x) = -3x^2 + 4x. What is the value of f(4)?",
+    "choices": [
+      "-40",
+      "-32",
+      "32",
+      "52",
+      "136"
+    ],
+    "answer": "G",
+    "explanation": "(G) f(4)  =  \u20133(4)<sup>2</sup> + 4(4)  =  \u201348 + 16  =  \u201332."
+  },
+  {
+    "id": "q41",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "A rectangular parking lot that is 3 feet longer than it is wide has an area of 550 square feet. How many feet long is the parking lot?",
+    "choices": [
+      "19",
+      "20",
+      "22",
+      "25",
+      "28"
+    ],
+    "answer": "J",
+    "explanation": "The correct answer is J. If a rectangular parking lot has a length, l, that is 3 feet longer than its width, w, then l  =  3 + w, or w  =  l - 3. The area of a rectangle is equal to its length times it width, or A  =  lw. Since the area of this parking lot is 550, lw  =  550. Substituting (l - 3) for To solve for l, factor the quadratic equation to get (l + 22)(l - 25)  =  0, making l  =  -22 or l  =  25. Since negative values for length do not make sense in this context, the length is 25."
+  },
+  {
+    "id": "q42",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "The ratio of the side lengths for a triangle is exactly 15:14:12. In a second triangle similar to the first, the longest side is 10 inches long. To the nearest tenth of an inch, what is the length of the shortest side of the second triangle?",
+    "choices": [
+      "6.4",
+      "8.0",
+      "9.3",
+      "12.0",
+      "Cannot be determined from the given information"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. You are given certain ratios in this problem, so you can set up a proportion to find the length of the shortest side of the second triangle. The ratio of the longest sides of both triangles is . Set the length of the shortest side of the second triangle to x so that the ratio of the shortest sides of both triangles is . Now, set up a proportion, cross-multiply, and solve for x:"
+  },
+  {
+    "id": "q43",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "If you graph the lines 3x+ 2y= \u20132 and 5x\u2013 y= 14 on a standard xy- graph, at which point will the lines intersect?",
+    "choices": [
+      "(1, \u20137)",
+      "(2, \u20134)",
+      "(\u20135, 4)",
+      "(\u20139, 3)",
+      "(11, 2)"
+    ],
+    "answer": "G",
+    "explanation": "G. Solve the two equations, 3x+ 2y =  \u20132 and 5x\u2013 y =  14, as a system of equations. To do this, multiply the second equation by 2 and then add it to the first equation: Now solve for x: x =  2 Replace xwith 2 in either equation and solve for y: 3(2) + 2y =  \u20132 6 + 2y =  \u20132 2y =  \u20138 y =  \u20134 At the point of intersection, x =  2 and y =  \u20134, so this point is (2, \u20134)."
+  },
+  {
+    "id": "q44",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "If a 25-foot ladder leans against a building and the base of the ladder is 15 feet from the bottom of the building, at what height does the top of the ladder touch the building?",
+    "choices": [
+      "10 ft.",
+      "18 ft.",
+      "20 ft.",
+      "30 ft.",
+      "40 ft."
+    ],
+    "answer": "H",
+    "explanation": "(H) The 25-foot ladder makes the hypotenuse of a right triangle (see diagram) with a base of 15 feet. Using the Pythagorean Theorem to find the missing side b, we get (15)<sup>2</sup> + b2  =  252. Solving for b gives 225 + b2  =  625 \u2192 b2  =  400. Taking the square root of both sides yields b  =  20 ft. Also, 15, 20, 25 is a Pythagorean triple (3, 4, 5)."
+  },
+  {
+    "id": "q45",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "In the standard (x, y) coordinate plane, what is the center of a circle with the equation (x - 2)^2 + (y + 1)^2 = 4?",
+    "choices": [
+      "(-2,1)",
+      "(-2,4)",
+      "(2,-1)",
+      "(4,-2)",
+      "(-2,2)"
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. The formula for a circle is (x - a)<sup>2</sup> + (y - b)<sup>2</sup>  =  r2, where (a, b) is the center of the circle and r is the radius of the circle. The question gives you the equation of the circle as (x - 2)<sup>2</sup> + (y + 1)<sup>2</sup>  =  4. So, a is 2 and b is -1. The center of the circle, (a, b), is (2, -1)."
+  },
+  {
+    "id": "q46",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "The measure of the vertex angle of an isosceles triangle is (a + 30)\u00b0. The base angles each measure (2a - 15)\u00b0. What is the measure in degrees of one of the base angles?",
+    "choices": [
+      "36\u00b0",
+      "45\u00b0",
+      "57\u00b0",
+      "66\u00b0",
+      "90\u00b0"
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. To solve this problem, you must remember that in an isosceles triangle, the base angles have the same measure. Since the sum of angles is 180\u00b0 for all triangles, 180  =  (a + 30) + 2(2a-15). Distributing and adding like terms yields Since the base angles are equivalent to 2a -15, they equal 2(36) - 15  =  72 - 15, or 57\u00b0."
+  },
+  {
+    "id": "q47",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "In the standard (x, y) coordinate plane, what is the distance between the points (4,-7) and (-1,5)?",
+    "choices": [
+      "5",
+      "12",
+      "13",
+      "20",
+      "26"
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. To find the distance between points (4,-7) and (-1,5) in the standard (x,y) coordinate plane, use the distance formula  as follows: Another way to look at this problem would be to draw a picture (as shown). Then you can use the Pythagorean Theorem to find the hypotenuse of the triangle that is formed from those points."
+  },
+  {
+    "id": "q48",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "In the standard (x, y) coordinate plane, if a square has the vertices (-2,-3), (2,-3), and (2,1), what is the set of coordinates for the final vertex?",
+    "choices": [
+      "(2,-1)",
+      "(1,-2)",
+      "(-1,2)",
+      "(-2,-1)",
+      "(-2,1)"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. To solve this problem it might be helpful to draw a picture like the one below. Since the figure is a square, the placement of the missing point becomes clear: the upper left corner. The point will share the same x-coordinate as (-2,-2) and the same y-coordinate as (2,1), making its coordinates (-2,1)."
+  },
+  {
+    "id": "q49",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "When graphed in the standard (x, y) coordinate plane, the lines x = -5 and y = x - 5 intersect at what point?",
+    "choices": [
+      "(-5,-10)",
+      "(-5,-5)",
+      "(-5,0)",
+      "(0,-5)",
+      "(0,0)"
+    ],
+    "answer": "A",
+    "explanation": "The correct answer is A. To solve this problem, substitute the equation x  =  -5 into y  =  x - 5 to find the y-coordinate at which the lines x  =  -5 and y  =  x - 5 intersect (the x-coordinate is -5 because it is given that x  =  -5). Thus, y  =  (-5)-5  =  -10. The point of intersection is (-5,-10)."
+  },
+  {
+    "id": "q50",
+    "category": "geometry",
+    "difficulty": "easy",
+    "text": "In order to clean her aquarium, Stephanie must remove half of the water. The aquarium measures 30 inches long, 16 inches wide, and 12 inches deep. The aquarium is currently completely full. What volume of water, in cubic inches, must Stephanie remove?",
+    "choices": [
+      "1,440",
+      "2,880",
+      "4,320",
+      "5,760",
+      "7,200"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. To solve this problem, calculate the volume of the aquarium and divide by 2. Since volume is equivalent to length \u00d7 width \u00d7 height, the volume is 30 \u00d7 16 \u00d7 12, or 5,760 cubic inches of water. Dividing by two, you see that half of the tank would be 2,880 cubic inches of water."
+  },
+  {
+    "id": "q51",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "On an xy- graph, three corners of a parallelogram are located at (3, 3), (4, \u2013 4), and (\u20132, \u20131). Which of the following points could be the remaining corner?",
+    "choices": [
+      "(8, 0)",
+      "(8, \u20131)",
+      "(\u20131, 9)",
+      "(\u20133, 6)",
+      "(\u20135, 7)"
+    ],
+    "answer": "D",
+    "explanation": "D. A good way to begin is to draw a picture showing the three points given, including possible places where a fourth point would form a parallelogram. Here\u2019s what your picture may look like: This figure shows three possible points for the remaining corner of the parallelogram: A, B, and C.To find the exact coordinates of these three additional points, choose any of the given points and count up and over (or down and over) to a second given point. Then, starting from the third given point, count the same number of steps up and over (or down and over) and label the point where you end up. By this method, you find that A  =  (\u20133, 6), B =  (9, 0), and C =  (\u20131, \u20138). Only point A is listed as an answer."
+  },
+  {
+    "id": "q52",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "The ratio of the side lengths for a triangle is exactly 7:11:13. In a second triangle similar to the first, the shortest side is 9 inches long. To the nearest tenth of an inch, what is the length of the longest side of the second triangle?",
+    "choices": [
+      "14.1",
+      "15",
+      "16.7",
+      "17.3",
+      "Cannot be determined from the given information."
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. To find the length of the longest side of the second triangle, use ratios of corresponding sides of each triangle. For example, , where x is the longest side of the second triangle. Cross-multiply to arrive at 117  =  7x. Divide by 7 to get x  =  about 16.7. If you selected answer choice B, the most common incorrect answer, you might have noticed that the difference in lengths of the smallest sides was 2 and then simply added 2 to the longest side of the first triangle to get 15 for the longest side of the second triangle."
+  },
+  {
+    "id": "q53",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "A system of linear equations is shown below.4y = 3x + 12-4y = -3x - 8Which of the following describes the graph of this system of linear equations in the standard (x, y) coordinate plane?",
+    "choices": [
+      "Two parallel lines with negative slope",
+      "Two parallel lines with positive slope",
+      "A single line with negative slope",
+      "A single line with positive slope",
+      "Two perpendicular lines"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. To see the properties of each linear equation more clearly, convert each to slope-intercept form (y  =  mx + b, where m is the slope and b is the y-intercept). The equation 4y  =  3x + 12 becomes  after you divide by 4. The equation -4y  =  -3x - 8 becomes  after you divide by -4. It is now clear that the equations are lines with slope , making them parallel lines with positive slope. However, since they have different y-intercepts, they are two distinct lines."
+  },
+  {
+    "id": "q54",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "A square field has an area of 22,500 square feet. To the nearest foot, what is the diagonal distance across the field?",
+    "choices": [
+      "150 feet",
+      "178 feet",
+      "191 feet",
+      "212 feet",
+      "260 feet"
+    ],
+    "answer": "J",
+    "explanation": "J. The area of the field is 22,500 square feet, so plug this value into the formula for the area of a square to find the length of the side: So the side of the field measures 150 feet. The diagonal of a square is the hypotenuse of a 45-45-90 triangle, which has three sides in a ratio of . Thus, the length of this diagonal is . (You can also use the Pythagorean theorem to find this result.)"
+  },
+  {
+    "id": "q55",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "A square pool with an area of 81 square feet is to be placed entirely within a circular enclosure with a radius of 10 feet. Tiles will be laid within the entire enclosure around the pool (but not under it). What is the approximate area, in square feet, of the enclosure that will be tiled?",
+    "choices": [
+      "81",
+      "233",
+      "315",
+      "396",
+      "Cannot be determined without knowing the exact placement of the pool."
+    ],
+    "answer": "G",
+    "explanation": "The correct answer is G. Since the area of the square pool is given, you must find the area of the circle, with a radius of 10, and subtract the area of the pool. The area of a circle is equal to \u03c0r2, where r is the radius. The area of this circle is 102\u03c0  =  100\u03c0 \u2248 314 square feet. Thus the area of the enclosure is approximately 314 - 81  =  233 square feet."
+  },
+  {
+    "id": "q56",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "What is the company's estimate for the number of square feet of carpeting needed for a room that is 15 feet by 18 feet, containing a stairway that is 6 feet by 6 feet with 8 stairs?",
+    "choices": [
+      "826",
+      "894",
+      "906",
+      "1,086",
+      "1,636"
+    ],
+    "answer": "C",
+    "explanation": "(C) Despite all the words in the problem, it just boils down to plugging the numbers into the proper variables and evaluating. Plugging x  =  15, y  =  18, w  =  6, z  =  6, and n  =  8 into the formula gives A  =  (15)(18) + (6)[6(2 \u00b7 8 \u2013 1) + 2 \u00b7 8]. Evaluating using the order of operations gives A  =  270 + 6[90 + 16]  =  270 + 636  =  906."
+  },
+  {
+    "id": "q57",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "Which of the following expresses the number of miles a runner must travel in a 4-lap race where the course is a circle of radius m miles?",
+    "choices": [
+      "4m",
+      "4\u03c0m",
+      "4\u03c0m^2",
+      "8\u03c0m",
+      "16\u03c0m"
+    ],
+    "answer": "J",
+    "explanation": "The correct answer is J. The number of miles a runner must travel in a 4-lap race where the course is a circle of radius m miles will be equal to 4 times the circumference of the circle. Since circumference is 2\u03c0r, where r is the radius, the circumference is 2\u03c0m. Since it is a 4-lap race, the total number of miles traveled is 4(2\u03c0m), or 8\u03c0m."
+  },
+  {
+    "id": "q58",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "Which of the following is an equation of the line that passes through the points (2, 4) and (-2, -12) in the standard (x, y) coordinate plane?",
+    "choices": [
+      "y = 8",
+      "4x - y = 4",
+      "4x + y = -4",
+      "7x - 3y = 2",
+      "8x - 2y = 7"
+    ],
+    "answer": "G",
+    "explanation": "(G) To write the equation of the line we use the formula y \u2013 y1  =  m(x \u2013 x1) where m is the slope of the line and (x1,y1) is any point on the line. First calculate m to get . Now, substitute m and point (2, 4) into the formula above to get y \u2013 4  =  4(x \u2013 2). Rewrite the equation in standard form to get y \u2013 4  =  4x \u2013 8 \u2192 4x \u2013 y  =  4."
+  },
+  {
+    "id": "q59",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "A circle in the standard (x, y) coordinate plane has center (12,-5) and radius 4 coordinate units. Which of the following is an equation of the circle?",
+    "choices": [
+      "(x - 12)^2 + (y - 5)^2 = 4",
+      "(x - 12)^2 - (y + 5)^2 = 4",
+      "(x - 12)^2 - (y - 5)^2 = 8",
+      "(x - 12)^2 + (y - 5)^2 = 16",
+      "(x - 12)^2 + (y + 5)^2 = 16"
+    ],
+    "answer": "E",
+    "explanation": "The correct answer is E. The equation of a circle is (x - h)<sup>2</sup> + (y - k)<sup>2</sup>  =  r2, where h and k are the x and y-coordinates of the center of the circle and r is the radius. Therefore, the equation of the circle centered at point (12, -5) with a radius of 4 is (x - 12)<sup>2</sup> + (y + 5)<sup>2</sup>  =  16."
+  },
+  {
+    "id": "q60",
+    "category": "geometry",
+    "difficulty": "medium",
+    "text": "After a snowstorm, city workers removed an estimated 12,000 cubic meters of snow from the downtown area. If this snow were spread in an even layer over an empty lot with dimensions 62 meters by 85 meters, about how many meters deep would the layer of snow be?",
+    "choices": [
+      "Less than 1",
+      "Between 1 and 2",
+      "Between 2 and 3",
+      "Between 3 and 4",
+      "More than 4"
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. To find the uniform depth, use the formula for volume, V, of a rectangular prism with the height h, length l, and width w, V  =  (l)(w)(h). Substitute the given values for the variables and solve for h: 12,000  =  (62)(85)(h), or 12,000  =  5, 270h. Thus , or about 2.277, which is between 2 and 3."
+  },
+  {
+    "id": "q61",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "The equation y= axb+ c produces the following (x, y) coordinate pairs: (0, 2), (1, 7), and (2, 42). What is the value of abc?",
+    "choices": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "60"
+    ],
+    "answer": "H",
+    "explanation": "H. To begin, plug x =  0 and y =  2 into the equation y =  axb+ c.Note that the first term drops out: 2  =  a(0)b+ c 2  =  c Now you can substitute 2 for cin the original equation, giving you y =  axb+ 2. Next, plug in x =  1 and y =  7. Notice that everything drops out except for the coefficient of the first term: 7  =  a(1)b+ 2 5  =  a You can now substitute 5 for ain the equation, giving you y =  5xb+ 2. Now plug in x =  2 and y =  42: 42  =  5(2)b+ 2 40  =  5(2)b 8  =  2b 23 =  2b 3  =  b Finally, you can see that abc  =  (5)(3)(2)  =  30."
+  },
+  {
+    "id": "q62",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "Andrea wants to fill in two sections of her backyard with sod that must be purchased in 2-x-2-foot squares. If the two sections measure 30 x 40 feet and 60 x 80 feet, how many squares of sod does she need to buy?",
+    "choices": [
+      "1,000",
+      "1,250",
+      "1,500",
+      "1,600",
+      "2,000"
+    ],
+    "answer": "H",
+    "explanation": "H. To begin, find the area of each of the two sections by multiplying the lengths of the sides: 30 feet \u00d740 feet  =  1,200 square feet 60 feet \u00d780 feet  =  4,800 square feet The total area that needs sod has an area of 1,200 + 4,800  =  6,000 square feet. Each individual square is 2 feet by 2 feet, so each has an area of 4 square feet. Because all the numbers are even, there will be no waste when the squares of sod are placed. Therefore, you just have to find the number of squares needed by dividing: 6,000 \u00f7 4  =  1,500"
+  },
+  {
+    "id": "q63",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "Jane ran around the perimeter of a rectangular park at a constant rate of 10 feet per second. The park has an area of 67,500 square feet, and its length is exactly three times its width. For how many seconds did Jane run?",
+    "choices": [
+      "60",
+      "120",
+      "240",
+      "360",
+      "480"
+    ],
+    "answer": "G",
+    "explanation": "G. The area of the park is 67,500 square feet. If you let wequal the width of the park, the length is 3w.Plug these numbers into the area formula for a rectangle and solve for w: If the width is 150 feet, the length is 150 \u00d73  =  450 feet. Plug these numbers into the formula for the perimeter of a rectangle: P =  2l+ 2w =  2(450) + 2(150)  =  900 + 300  =  1,200 The perimeter of the park is 1,200 feet. Jane ran at 10 feet per second, so she ran for 120 seconds (because 1,200 \u00f7 10  =  120)."
+  },
+  {
+    "id": "q64",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "When graphed in the standard (x, y) coordinate plane, the graphs of y = x^2 - 5 and y = x + 1 intersect at which of the following points?",
+    "choices": [
+      "(-3, 2) and (2, 3)",
+      "(-3, 4) and (2, -1)",
+      "(3, -4) and (-2, 1)",
+      "(3, 4) and (-2, -1)",
+      "The graphs do not intersect."
+    ],
+    "answer": "D",
+    "explanation": "(D) Substituting x + 1 for y in the first equation gives x + 1  =  x2 \u2013 5. Solving for x gives x2 \u2013 x \u2013 6  =  0. Factor to get (x \u2013 3)(x + 2)  =  0. Solve for x: x \u2013 3  =  0 \u2192x  =  3 and x + 2  =  0 \u2192x  =  \u20132. Substitute these values back into either equation for x to solve for y. Solving for y we get y  =  (3) + 1 \u2192 y  =  4 and y  =  (\u20132) + 1 \u2192 y  =  \u20131 so the two points of intersection are (3, 4) and (\u20132, \u20131)."
+  },
+  {
+    "id": "q65",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "In the xy-coordinate system, if (r, s) and (r + 2, s + t) are two points on the line defined by the equation y = 4x + 5, then t = ?",
+    "choices": [
+      "4",
+      "5",
+      "8",
+      "9",
+      "11"
+    ],
+    "answer": "H",
+    "explanation": "The correct answer is H. To solve this problem, you need to recognize that the slope of the line is equal to 4. In the standard equation for a line, y  =  mx + b, m is equivalent to the slope. The slope is equal to the change in y-values over the change in x-values; set up the following equation to solve for t:"
+  },
+  {
+    "id": "q66",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "An isosceles triangle contains three angles that measure 40\u00b0, x\u00b0, and y\u00b0. Which of the following CANNOT be true?",
+    "choices": [
+      "x= y",
+      "x= 50",
+      "x\u2013 y= 60",
+      "x= 70",
+      "x= 100"
+    ],
+    "answer": "B",
+    "explanation": "B. Every triangle has three angles that add up to 180\u00b0, and an isosceles triangle has two equivalent angles. Therefore, the three angles of this triangle are either 40\u00b0 + 40\u00b0 + 100\u00b0 or 40\u00b0 + 70\u00b0 + 70\u00b0. In any case, this triangle can\u2019t include a 50\u00b0 angle."
+  },
+  {
+    "id": "q67",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "The measures of the lengths of the 3 sides of a triangle are prime numbers. If 2 of the sides are 5 and 23, how many different lengths are possible for the third side?",
+    "choices": [
+      "1",
+      "2",
+      "9",
+      "More than 18 but less than 29",
+      "An infinite number"
+    ],
+    "answer": "B",
+    "explanation": "(B) Using the triangle inequality theorem, we know the length of the third side of the triangle is between 23 \u2013 5  =  18 and 23 + 5  =  28. Between 18 and 28 there are exactly two prime numbers, 19 and 23. Therefore, the answer is 2."
+  },
+  {
+    "id": "q68",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "If a wheel on a stationary bike is 26 inches in diameter, and Mike pedals to make the wheel revolve 50 times, what would be the total distance that the wheel would travel if it weren't stationary?",
+    "choices": [
+      "169\u03c0",
+      "1,300",
+      "676\u03c0",
+      "1,300\u03c0",
+      "2,600\u03c0"
+    ],
+    "answer": "J",
+    "explanation": "(J) To find the total distance traveled after 50 revolutions we find the circumference of the wheel and multiply that answer by 50. Calculating, we get C  =  \u03c0d  =  26\u03c0. Multiplying by 50 we get 26\u03c0 \u00b7 50  =  1,300\u03c0."
+  },
+  {
+    "id": "q69",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "Each side of a given cube is a square with an area of 729 square inches. What is the volume of the cube in cubic inches?",
+    "choices": [
+      "3^3",
+      "3^9",
+      "3^12",
+      "3^18",
+      "3^64"
+    ],
+    "answer": "G",
+    "explanation": "(G) If a square has an area of 729, the length of a side is   =  27  =  33. The volume of a cube is s3, where s is the length of a side. Thus, in this problem V  =  (33)<sup>3</sup>  =  39."
+  },
+  {
+    "id": "q70",
+    "category": "geometry",
+    "difficulty": "hard",
+    "text": "Three vertices of a rectangle in the standard (x, y) coordinate plane have the coordinates (-2,3), (4,3) and (4,2). What are the coordinates of the fourth vertex?",
+    "choices": [
+      "(-2,-2)",
+      "(3,-3)",
+      "(-3,3)",
+      "(2,-2)",
+      "(-2,2)"
+    ],
+    "answer": "E",
+    "explanation": "The correct answer is E. Graph the rectangle on a coordinate graph. As you can see from the graph, the fourth vertex must be (-2, 2)."
+  },
+  {
+    "id": "q71",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "A survey is conducted among 700 high-school students to see who their favorite college basketball teams are. If 250 students like the Hawks, 200 students like the Vikings, 50 students like the Bears, and the remaining students like the Warriors, approximately what percentage of the 700 high school students answered that the Warriors were their favorite team? (round to the nearest tenth of a percentage point)",
+    "choices": [
+      "14.3%",
+      "28.6%",
+      "42.9%",
+      "56.2%",
+      "78.6%"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. To find the percentage of the 700 high-school students who answered that the Warriors were their favorite team, divide the number of students who answered Warriors by 700 and multiply by 100%. To find the number of students who answered Warriors, add the total number of students who answered that they liked a different team and subtract that quantity from 700. Thus, the percentage of students who answered Warriors is , or , which is , or approximately 28.6%."
+  },
+  {
+    "id": "q72",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "A set of numbers consists of all the odd integers that are greater than 1 and less than 25. What is the probability that a number picked at random from the set will be divisible by 3?",
+    "choices": [
+      "325",
+      "18",
+      "13",
+      "411",
+      "713"
+    ],
+    "answer": "D",
+    "explanation": "The correct answer is D. To solve this problem, first list the odd integers greater than 1 but less than 25: 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23. There are eleven such integers. Now, select the integers from that set that are divisible by 3: 3, 9, 15, and 21. The probability that a number picked at random from the set will be divisible by 3 is ."
+  },
+  {
+    "id": "q73",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "At a local restaurant a customer can order a lunch special with the following choices: a salad or 2 kinds of soup and a sandwich with 4 types of meat, 2 types of bread, and 3 types of cheese. How many different combinations could be made for the lunch special?",
+    "choices": [
+      "11",
+      "12",
+      "48",
+      "72",
+      "96"
+    ],
+    "answer": "D",
+    "explanation": "(D) To calculate total combinations multiply all your choices together. There is one hitch in this problem: your first decision is either 1 salad OR 2 different soups, which is a total of 3 options for your first choice. Multiplying this number with your choices for meat (4), bread (2), and cheese (3), we get 3 \u00b7 4 \u00b7 2 \u00b7 3  =  72."
+  },
+  {
+    "id": "q74",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "This semester, Gerry scored an average of 93 on his five history exams. He got the same score on his first two exams, and then he got a 94, an 85, and a 90 on the remaining exams. What score did he receive on his first two exams?",
+    "choices": [
+      "95",
+      "96",
+      "97",
+      "98",
+      "99"
+    ],
+    "answer": "J",
+    "explanation": "J. Let x equal the score that Gerry received on each of his first two exams. Plug in his scores, the number of exams he took, and his average into the formula for the mean: Solve for xby first multiplying both sides of the equation by 5 to eliminate the fraction: 465  =  2x+ 269 196  =  2x 98  =  x"
+  },
+  {
+    "id": "q75",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "Which of the following data sets has the smallest standard deviation?",
+    "choices": [
+      "1, 17",
+      "1, 2, 3, 4",
+      "2, 2, 3, 6, 6, 8",
+      "15, 30, 40",
+      "90, 90, 90, 90, 90"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. Standard deviation is a measure of how spread out numbers are in a given data set, or how much the numbers in the data set deviate from the mean. Because the numbers in answer choice K are all the same number, the data set has the smallest standard deviation."
+  },
+  {
+    "id": "q76",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "William earned $3,200 per month as a teacher for the ten months from September to June. Then he took a job as a barista at a local caf\u00e9, where he earned $2,000 per month during July and August. What was his average monthly pay for the 12 months?",
+    "choices": [
+      "$2,400",
+      "$2,500",
+      "$2,600",
+      "$2,800",
+      "$3,000"
+    ],
+    "answer": "E",
+    "explanation": "E. William earned $3,200 \u00d710  =  $32,000 as a teacher, and he earned $2,000 \u00d72  =  $4,000 as a barista. So he earned $32,000 + $4,000  =  $36,000 over the 12 months. Plug these values into the formula for the mean:"
+  },
+  {
+    "id": "q77",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "The average of a and b is 6 and the average of a, b, and c is 11. What is the value of c?",
+    "choices": [
+      "21",
+      "17",
+      "13",
+      "8",
+      "5"
+    ],
+    "answer": "A",
+    "explanation": "The correct answer is A. To solve this problem, first recognize that , which means that a + b  =  12. Also, , which means that a + b + c  =  33. Therefore, 12 + c  =  33, so c must equal 33 - 12, or 21."
+  },
+  {
+    "id": "q78",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "It is estimated that, from the beginning of 1993 to the end of 1997, the average number of CDs bought by teenagers increased from 7 per year to 15 per year. During the same time period, the average number of video games purchased by teenagers increased from 6 per year to 18 per year. Assuming that in each case the rates or purchase are the same, in what year did teenagers buy the same average number of CDs and video games?",
+    "choices": [
+      "1993",
+      "1994",
+      "1995",
+      "1996",
+      "1997"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. The best way to solve this problem is to set up a table indicating the time period in years and the number of both CDs and video games purchased during the years given. The rate of purchase is the same, so, based on information in the problem, you can fill in the table below. Teenagers bought the same average number of CDs and video games in 1994."
+  },
+  {
+    "id": "q79",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "A bag contains only quarters, dimes, and nickels. The probability of randomly selecting a quarter is 1/6. The probability of randomly selecting a nickel is 1/4. Which of the following could be the total number of coins in the bag?",
+    "choices": [
+      "15",
+      "24",
+      "30",
+      "32",
+      "40"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. Since you cannot have a partial coin, the total number of coins in the bag must be divisible by both 6 and 4 (1/6 are quarters and 1/4 are nickels). The only answer choice that is divisible by both 6 and 4 is 24."
+  },
+  {
+    "id": "q80",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "Damien played golf on each of the four days of his vacation. His scores on the first three days were 93, 92, and 89, and his average for the four days was 90. What was his score on the fourth day?",
+    "choices": [
+      "84",
+      "85",
+      "86",
+      "87",
+      "88"
+    ],
+    "answer": "H",
+    "explanation": "H. Let xbe Damien\u2019s score on the fourth day. So his four scores were 93, 92, 89, and x;his average was 90. Plug these numbers into the formula for the mean and simplify: Solve for x: 360  =  274 + x 86  =  x"
+  },
+  {
+    "id": "q81",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "Tara\u2019s three bowling scores in a tournament were 167, 178, and 186. What was her average score for the tournament?",
+    "choices": [
+      "176",
+      "177",
+      "178",
+      "179",
+      "180"
+    ],
+    "answer": "G",
+    "explanation": "G. Tara\u2019s scores for 3 games were 167, 178, and 186. To find the average, simply place these numbers into the formula for the mean:"
+  },
+  {
+    "id": "q82",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "Find two arithmetic means between 11 and 26 such that the difference between consecutive numbers is the same:11,________ ,________, 26",
+    "choices": [
+      "14, 18",
+      "15, 20",
+      "16, 21",
+      "17, 23",
+      "18, 24"
+    ],
+    "answer": "C",
+    "explanation": "(C) 11, 16, 21, 26 is an arithmetic sequence with a common difference equal to 5."
+  },
+  {
+    "id": "q83",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "A password for a computer system requires exactly 6 characters. Each character can be either one of the 26 letters from A to Z or one of the ten digits from 0 to 9. The first character must be a letter and the last character must be a digit. How many different possible passwords are there?",
+    "choices": [
+      "less than 107",
+      "between 107 and 108",
+      "between 108 and 109",
+      "between 109 and 1010",
+      "more than 1010"
+    ],
+    "answer": "C",
+    "explanation": "C. The first character must be a letter, so 26 possibilities exist for this character. The last (6th) character must be a digit, so 10 possibilities exist for this one. The remaining four characters can be either a letter or a digit, so 36 possibilities exist for each of these. The following chart organizes this information: 1st 2nd 3rd 4th 5th 6th 26 36 36 36 36 10 Multiply these results: 26 \u00d736 \u00d736 \u00d736 \u00d736 \u00d710  =  436,700,160 This result has 9 digits, so it\u2019s between 108(100,000,000) and 109(1,000,000,000)."
+  },
+  {
+    "id": "q84",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "If you multiply two integers together and then add 4, the result is 40. Which of the following could NOT be the sum of the two numbers?",
+    "choices": [
+      "12",
+      "13",
+      "15",
+      "18",
+      "20"
+    ],
+    "answer": "J",
+    "explanation": "J. Let the two integers equal xand y,and then create the following equation and simplify: xy+ 4  =  40 xy =  36 So xand yare a pair of integers that equal 36. Try adding all possible combinations of two integers that multiply out to 36: 1 \u00d736  =  36 1 + 36  =  37 2 \u00d718  =  36 2 + 18  =  20 3 \u00d712  =  36 3 + 12  =  15 4 \u00d79  =  36 4 + 9  =  13 6 \u00d76  =  36 6 + 6  =  12 This list of sums includes 12, 13, 15, and 20, but not 18. Thus, no pair of integers both satisfies the original equation and adds up to 18."
+  },
+  {
+    "id": "q85",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "Alfred and Rani both picked different two-digit numbers. If you multiply Alfred\u2019s number by 5 and double Rani\u2019s number, the sum is 300. If you double Alfred\u2019s number and multiply Rani\u2019s number by 3, the sum of the two numbers is 252. What is the sum of their two numbers?",
+    "choices": [
+      "96",
+      "112",
+      "128",
+      "144",
+      "150"
+    ],
+    "answer": "F",
+    "explanation": "F. Let aequal Alfred\u2019s number and rRani\u2019s. Then, translate the statements in the question into two equations as follows: 5a+ 2r =  300 2a+ 3r =  252 Multiply the first equation by 3 and the second equation by 2, and then subtract the second from the first: Solve for a: a =  36 Plug in 36 for ain either equation (the second equation looks easier), and then solve for r: 2(36) + 3r =  252 72 + 3r =  252 3r =  180 r =  60 Therefore, the sum of the two numbers is 36 + 60  =  96."
+  },
+  {
+    "id": "q86",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "What is the sixth term of the geometric sequence whose second term is 2 and whose fifth term is 16?",
+    "choices": [
+      "-64",
+      "-32",
+      "38",
+      "64",
+      "128"
+    ],
+    "answer": "B",
+    "explanation": "The correct answer is B. A geometric sequence is a sequence of numbers where each term after the first is found by multiplying the previous term by a fixed, nonzero number called the common ratio. Your first step in answering this question is to find the common ratio, then fill in the missing terms in the sequence. Since the second term is -2, -2 is a good logical choice for the common ratio. That would make the six terms of the sequence 1, -2, 4, -8, 16, and -32."
+  },
+  {
+    "id": "q87",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "How many prime numbers are there between 50 and 70?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "A",
+    "explanation": "(A) The only possible candidates are 51, 53, 57, 59, 61, 63, 67, and 69. B, C, D, and E are incorrect because there are no even primes greater than 2, and 55 and 65 are multiples of 5. You counted too many prime numbers. 51  =  3(17), 57  =  3(19), 63  =  3(21), and 69  =  3(23). That leaves 53, 59, 61, and 67. So there are 4 prime numbers between 50 and 70."
+  },
+  {
+    "id": "q88",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "Which of the following is the greatest common factor of 60 and 64?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": "G",
+    "explanation": "G. Start with the highest number in the answers and work your way down: The number 10 is a factor of 60 but not 64, so Choice (K) is wrong. The number 8 isn\u2019t a factor of 60, so Choice (J) is wrong. The number 6 is a factor of 60 but not 64, so Choice (H) is wrong. The number 4 is a factor of both 60 and 64, so the correct answer is Choice (G)."
+  },
+  {
+    "id": "q89",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "Which of the following numbers completes the sequence 3, 8, 14, 21, 29, ___?",
+    "choices": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "answer": "D",
+    "explanation": "D. The numbers increase at a somewhat steady rate, so you have to figure out how much you have to add to each number to produce the next in the sequence: 3 + 5 =  8; 8 + 6 =  14; 14 + 7 =  21; 21 + 8 =  29, and so on. The rule for the sequence is to add successively larger numbers to each number; therefore, the next number is 29 + 9 =  38."
+  },
+  {
+    "id": "q90",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "What is the missing number in the sequence 1, 5, 10, 16, 23, 31, __?",
+    "choices": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "answer": "J",
+    "explanation": "J. Each number in the sequence is a bit higher than the one before it, so see how much needs to be added to each number to produce the rest. As you can see, if you add 4, then 5, then 6, and so forth, the numbers add up correctly: 1 (+ 4  =  ) 5 (+ 5  =  ) 10 (+ 6  =  ) 16 (+ 7  =  ) 23 (+ 8  =  ) 31 (+ 9  =  ) 40"
+  },
+  {
+    "id": "q91",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "The number 4 is the smallest positive integer that has exactly three factors: 1, 2, and 4. If k is the next-highest integer that also has exactly three factors, what is the sum of the three factors of k?",
+    "choices": [
+      "13",
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "answer": "F",
+    "explanation": "F. The greatest of the five possible answers is 20, so kis less than 20. Use trial and error to find the value of k: Factors of 5:1 5 Factors of 6:1 2 3 6 Factors of 7:1 7 Factors of 8:1 2 4 8 Factors of 9:1 3 9 Thus, k =  9, and the sum of the factors of kis 1 + 3 + 9  =  13."
+  },
+  {
+    "id": "q92",
+    "category": "number-quantity",
+    "difficulty": "easy",
+    "text": "If x and y are integers such that y > 12 and 2x + y = 19, which of the following is the solution set for x?",
+    "choices": [
+      "x \u2265 4",
+      "x \u2265 3",
+      "x \u2264 4",
+      "x \u2264 3",
+      "x \u2264 0"
+    ],
+    "answer": "D",
+    "explanation": "(D) Solving the second equation for y gives y  =  19 \u2013 2x. Substituting this expression into the inequality for y gives 19 \u2013 2x > 12. Solve the inequality for x to get \u20132x > \u20137 \u2192 x < 3.5. Since the solution for x must be an integer, the inequality becomes x \u2264 3."
+  },
+  {
+    "id": "q93",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "Which of the following is (are) equivalent to the mathematical operation a(b - c) for all real numbers a, b, and c?I. ca - baII. ab - acIII. (b - c)a",
+    "choices": [
+      "II only",
+      "I and II only",
+      "I and III only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "answer": "D",
+    "explanation": "The correct answer is D. This question tests your ability to recognize and apply the distributive property of multiplication. According to the distributive property, for any numbers a, b, and c, a(b - c)  =  ab - ac. a(b - c)  =  ab - ac which is NOT equivalent to ca - ba, so Roman Numeral I is incorrect; eliminate answer choices B, C, and E. ab - ac, so Roman Numeral II is correct. (b - c)a, so Roman Numeral III is also correct. Since II and III are equivalent to a(b - c), answer choice D is correct."
+  },
+  {
+    "id": "q94",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "For real numbers x and y, when is the equation |2x + 3y| = |2x - 3y| true?",
+    "choices": [
+      "Never",
+      "Always",
+      "Only when 2x = 3y",
+      "Only when x = 0 and y = 0",
+      "Only when x = 0 or y = 0"
+    ],
+    "answer": "E",
+    "explanation": "(E) Sometimes the best way to find the right answer is to plug in values and eliminate wrong answers. Starting with x  =  1 and y  =  1, we get |2(1) + 3(1)|  =  |2(1) \u2013 3(1)| \u2192 |5|  =  |\u20131| \u2192 5  =  1. This is not true, which eliminates choices B and C. Next, substitute x  =  0 and y  =  1 to get |2(0) + 3(1)|  =  |2(0) \u2013 3(1)| \u2192 |3|  =  |\u20133| \u2192 3  =  3, which is a true statement eliminating choices A and D leaving E as the correct answer."
+  },
+  {
+    "id": "q95",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "If a and b are positive integers such that the greatest common factor of a^2b^2 and ab^3 is 45, then which of the following could b equal?",
+    "choices": [
+      "3",
+      "5",
+      "9",
+      "15",
+      "45"
+    ],
+    "answer": "F",
+    "explanation": "The correct answer is F. One way to solve this problem is to recognize that ab2 is a common factor of a2b2 and ab3. Therefore, it must also be a factor of 45, which can be factored as 5 \u00d7 32. Now you can see that b could be 3, and since there can only be one correct answer, F must be it. If you test a  =  5 and b  =  3, you see that the greatest common factor of 52 \u00d7 32 and 5 \u00d7 33 is 5 \u00d7 32, which equals 45."
+  },
+  {
+    "id": "q96",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "Which of the following is the greatest common factor of 36m^4n^3p^5 and 24m^2n?",
+    "choices": [
+      "6m^2n",
+      "6m^4n^3p^5",
+      "12m^2n",
+      "12m^2np^5",
+      "72m^2n"
+    ],
+    "answer": "H",
+    "explanation": "(H) To find the greatest common factor of two numbers, first find the largest number that divides into both 24 and 36. Testing various numbers gives 12 as the GCF. To find the GCF of two like variables, always take the smallest power. The GCF of m4 and m2 is m2 because it is the smaller power. Doing this for n and p as well gives the answer 12m2n."
+  },
+  {
+    "id": "q97",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "What is the smallest possible value for the product of 2 integers that differ by 7?",
+    "choices": [
+      "8",
+      "0",
+      "-6",
+      "-10",
+      "-12"
+    ],
+    "answer": "K",
+    "explanation": "The correct answer is K. The smallest possible value will occur when it is negative. A negative product will result only when one of the numbers is positive and one is negative. The possible pairs are then -1 and 6, -2 and 5, -3 and 4, -4 and 3, - 5 and 2, and -6 and 1. Of these pairs, the smallest product is (-3)(4)  =  (-4)(3), or -12."
+  },
+  {
+    "id": "q98",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "If m, n, and p are positive integers such that m + n is even and the value of (m + n)^2 + n + p is odd, which of the following must be true?",
+    "choices": [
+      "m is odd",
+      "n is even",
+      "p is odd",
+      "If n is even, p is odd",
+      "If p is odd, n is odd"
+    ],
+    "answer": "J",
+    "explanation": "The correct answer is J. You are given that m + n is even and the value of (m + n)<sup>2</sup> is also even. However, because (m + n)<sup>2</sup> + n + p is odd, the sum n + p must be odd. A sum of two positive integers is odd only when one is even and one is odd. Therefore, it must be true that if n is even, p is odd."
+  },
+  {
+    "id": "q99",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "Which of the following is a factored form of 6x^3y+6xy^3?",
+    "choices": [
+      "6x^3y^3(y + x)",
+      "6xy(x^2 + y^2)",
+      "12xy(x^2 + y^2)",
+      "6x^3y^3",
+      "12x^4y^4"
+    ],
+    "answer": "G",
+    "explanation": "The correct answer is G. An efficient way to solve this problem is to expand the answer choices using the Distributive Property. F.  6x3y3(x + y)  =  6x4y3 + 6x3y4; this is not equivalent to 6x3y + 6xy3. G.  6xy(x2 + y2)  =  6x3y + 6xy3, so answer choice G is correct."
+  },
+  {
+    "id": "q100",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "Consider all products ab such that a is divisible by 8 and b is divisible by 14. Which of the following whole numbers is NOT a factor of each product ab?",
+    "choices": [
+      "4",
+      "8",
+      "12",
+      "56",
+      "112"
+    ],
+    "answer": "C",
+    "explanation": "The correct answer is C. The quickest way to solve this problem is to recognize that, if a is divisible by 8 and b is divisible by 14, then ab must be divisible by 8 \u00d7 14, which is 112. The only answer choice that does not divide evenly into 112 is 12."
+  },
+  {
+    "id": "q101",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "The first and second terms of a geometric sequence are a and ab, in that order. What is the 643rd term of the sequence?",
+    "choices": [
+      "(ab)^642",
+      "(ab)^643",
+      "a^642b",
+      "a^643b",
+      "ab^642"
+    ],
+    "answer": "E",
+    "explanation": "The correct answer is E. Refer to the following chart to follow the patter of the sequence. Since the power of b is one less than the number of terms, the nth term will be abn-1. The 643rd term will then be ab643-1  =  ab642."
+  },
+  {
+    "id": "q102",
+    "category": "number-quantity",
+    "difficulty": "medium",
+    "text": "How many different positive integers are factors of both 28 and 42?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "More than 4"
+    ],
+    "answer": "D",
+    "explanation": "D. List the factors of both 28 and 42: Factors of 28:1 2 4 7 14 28 Factors of 42:1 2 3 6 7 14 21 42 Now you can see that 1, 2, 7, and 14 are factors of both numbers, so the correct answer is Choice (D)."
+  },
+  {
+    "id": "q103",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "When she chooses a password, Eloise always uses exactly ten different characters: five letters (A, B, C, D, and E) and five numbers (2, 3, 4, 5, and 6). Additionally, she always ensures that no pair of letters is consecutive and that no pair of numbers is consecutive. How many different passwords conform to these rules?",
+    "choices": [
+      "fewer than 1,000",
+      "between 1,000 and 10,000",
+      "between 10,000 and 100,000",
+      "between 100,000 and 1,000,000",
+      "more than 1,000,000"
+    ],
+    "answer": "H",
+    "explanation": "H. The first character of the password can be any letter or number, so Eloise has ten options. Her second choice must be from the set (letter or number) not yet used, so she has five options. Choice 3 is from the same set as Choice 1, and she has four options left. Choice 4 is the second item from the same set as Choice 2, so she has four options. Choices 5 and 6 are from different sets, each with three options; Choices 7 and 8 are from different sets, each with two options; Choices 9 and 10 are from different sets, each with only one option remaining. You can see this information in the following chart: 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 10 5 4 4 3 3 2 2 1 1 To find the total number of possible passwords, multiply these numbers together: 10 \u00d75 \u00d74 \u00d74 \u00d73 \u00d73 \u00d72 \u00d72 \u00d71 \u00d71  =  28,800"
+  },
+  {
+    "id": "q104",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "If the least common multiple of 9, 10, 12, and v is 540, which of the following could be v?",
+    "choices": [
+      "18",
+      "24",
+      "27",
+      "36",
+      "45"
+    ],
+    "answer": "C",
+    "explanation": "C. To begin, notice that 540 isn\u2019t a multiple of 24, so you can rule out Choice (B). Now find the least common multiple (LCM) of 9, 10, and 12. The LCM of 9 and 10 is 90, so the LCM of 9, 10, and 12 must be a multiple of 90. Here are the first six multiples of 90: 90, 180, 270, 360, 450, 540 The number 180 is a multiple of 12 as well, so the LCM of 9, 10, and 12 is 180. However, 180 also is a multiple of 18, 36, and 45. So if any of these numbers were v,the LCM of 9, 10, 12, and vwould be 180. As a result, you can rule out Choices (A), (D), and (E), leaving Choice (C) as your only answer."
+  },
+  {
+    "id": "q105",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "What is the sum of the first 15 multiples of 5?",
+    "choices": [
+      "375",
+      "560",
+      "600",
+      "750",
+      "1,200"
+    ],
+    "answer": "C",
+    "explanation": "(C) To find the sum of an arithmetic sequence we use the formula  where n is the number of numbers in the sequence, s0 is the first number in the sequence, and sn is the last number in the sequence. We know n  =  15, s0  =  5, but we still need to calculate the 15th multiple of 5. Take 5 \u00b7 15  =  75 so sn  =  75. Now substitute everything into the equation to get . If you do not have these formulas memorized and you had enough time, you could find the sum by listing the first 15 multiples of 5 and adding them together with a calculator. It takes more time, but it is just as effective."
+  },
+  {
+    "id": "q106",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "For how many different integers b (consider positive integers, negative integers, and zero) does x^2 + bx + 20 factor into linear factors with integer coefficients?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "K",
+    "explanation": "(K) This problem is an example of linear programming. However, we do not have to actually do linear programming. All we need to do is write 4 ordered pairs using combinations of smallest and largest possible values of x with smallest and largest possible values of y. These 4 ordered pairs are (\u20132, \u20133), (\u20132, 3), (5, \u20133), and (5, 3). Then evaluate (x \u2013 y) for each. We get \u20132 \u2013 (\u20133)  =  1, \u20132 \u20133  =  5, 5 \u2013 (\u20133)  =  8, and 5 \u2013 3  =  2. The largest of these is 8, which is the maximum possible value."
+  },
+  {
+    "id": "q107",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "If a number sequence begins 1, 3, 4, 6, 7, 9, 10, 12 . . ., which of the following numbers does NOT appear in the sequence?",
+    "choices": [
+      "34",
+      "43",
+      "57",
+      "65",
+      "72"
+    ],
+    "answer": "J",
+    "explanation": "J. The sequence includes all multiples of 3, including 57 and 72, so Choices (H) and (K) are ruled out. The sequence also includes every number that\u2019s 1 added to a multiple of 3, which includes 34 (33 + 1) and 43 (42 + 1), so Choices (F) and (G) are ruled out. By the process of elimination, Choice (J) is the correct answer."
+  },
+  {
+    "id": "q108",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "If p and q are positive integers, and 6pq^4 and 12p^2q^2 have a greatest common factor of 1,050, then which of the following is a possible value for the sum of p and q?",
+    "choices": [
+      "6",
+      "8",
+      "12",
+      "35",
+      "42"
+    ],
+    "answer": "C",
+    "explanation": "(C) The GCF of 6pq4 and 12p2q2 is 6pq2. Thus 6pq2  =  1,050 or pq2  =  175. It asks for a possible value of p and q. One way of finding p and q, is to find the prime factorization of 175. It is 7(5)2. Comparing pq2 to 7(5)2, we see that p  =  7 and q  =  5. So p + q  =  7 + 5  =  12."
+  },
+  {
+    "id": "q109",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "Which of the following is NOT a factor of 4x2y4\u2013 12x3y2\u2013 8xy3?",
+    "choices": [
+      "2x2",
+      "2xy2",
+      "\u20132y",
+      "4y2",
+      "4xy"
+    ],
+    "answer": "F",
+    "explanation": "F. To begin, find the greatest common factors (GCF) of the coefficient, the x,and the yfor the expression 4x2y4\u2013 12x3y2\u2013 8xy3: The GCF of 4, 12, and 8 is 4. The GCF of x2, x3, and xis x. The GCF of y4, y2, and y3is y2. Thus, 2x2isn\u2019t a factor of 4xy2."
+  },
+  {
+    "id": "q110",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "If m and n are both factors of 75, which of the following could equal m+ n:",
+    "choices": [
+      "12",
+      "18",
+      "22",
+      "36",
+      "54"
+    ],
+    "answer": "G",
+    "explanation": "G.Begin by listing the factors of 75: Factors of 75:1 3 5 15 25 75 Thus, m and n could be any of these six values. A bit of trial and error working with these numbers reveals that 3 + 15  =  18."
+  },
+  {
+    "id": "q111",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "For all real numbers x and y, (2x + 3y)^2 = ?",
+    "choices": [
+      "6x^2y^2",
+      "4x^2 + 6y^2",
+      "4x^2 + 9y^2",
+      "4x^2 + 6xy + 6y^2",
+      "4x^2 + 12xy + 9y^2"
+    ],
+    "answer": "K",
+    "explanation": "(K) (2x + 3y)<sup>2</sup> means (2x + 3y)(2x + 3y)  =  2x(2x) + 2x(3y) + 3y(2x) + (3y)(3y). This simplifies to 4x2 + 6xy + 6xy + 9y2 and finally to 4x2 + 12xy + 9y2."
+  },
+  {
+    "id": "q112",
+    "category": "number-quantity",
+    "difficulty": "hard",
+    "text": "Which of the following is the factored form of the ex pression 12x^2 - x - 6?",
+    "choices": [
+      "(3x + 2) (4x - 3)",
+      "(3x - 2) (4x + 3)",
+      "(4x + 2) (3x - 3)",
+      "(6x + 1) (2x - 6)",
+      "(x - 2) (12x + 3)"
+    ],
+    "answer": "A",
+    "explanation": "(A) Checking each of the solutions using FOIL gives (3x + 2)(4x \u2013 3)  =  12x2 \u2013 9x + 8x \u2013 6  =  12x2 \u2013 x \u2013 6."
+  },
+  {
+    "id": "q113",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "If f(x) = 3x + 7, what is f(4)?",
+    "choices": [
+      "12",
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "answer": "D",
+    "explanation": "Substitute x = 4: f(4) = 3(4) + 7 = 12 + 7 = 19."
+  },
+  {
+    "id": "q114",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "If g(x) = x\u00b2 \u2212 1, what is g(3)?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": "C",
+    "explanation": "Substitute x = 3: g(3) = 3\u00b2 \u2212 1 = 9 \u2212 1 = 8."
+  },
+  {
+    "id": "q115",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "If f(x) = 2x \u2212 5, what value of x makes f(x) = 0?",
+    "choices": [
+      "\u22125",
+      "\u22122.5",
+      "0",
+      "2.5",
+      "5"
+    ],
+    "answer": "D",
+    "explanation": "Set 2x \u2212 5 = 0. Add 5: 2x = 5. Divide by 2: x = 2.5."
+  },
+  {
+    "id": "q116",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "Which of the following represents a linear function?",
+    "choices": [
+      "y = x\u00b2",
+      "y = 3x + 1",
+      "y = 1/x",
+      "y = \u221ax",
+      "y = |x|"
+    ],
+    "answer": "B",
+    "explanation": "A linear function has the form y = mx + b. Only y = 3x + 1 fits this form."
+  },
+  {
+    "id": "q117",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "If h(x) = \u22122x + 10, what is h(\u22123)?",
+    "choices": [
+      "4",
+      "10",
+      "14",
+      "16",
+      "22"
+    ],
+    "answer": "D",
+    "explanation": "h(\u22123) = \u22122(\u22123) + 10 = 6 + 10 = 16."
+  },
+  {
+    "id": "q118",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "A function is defined as f(x) = 5x. What is f(a + 2)?",
+    "choices": [
+      "5a",
+      "5a + 2",
+      "5a + 7",
+      "5a + 10",
+      "5(a + 2) + 5"
+    ],
+    "answer": "D",
+    "explanation": "Replace x with (a + 2): f(a + 2) = 5(a + 2) = 5a + 10."
+  },
+  {
+    "id": "q119",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "If f(x) = x\u00b2 + 3x, what is f(0)?",
+    "choices": [
+      "\u22123",
+      "0",
+      "3",
+      "6",
+      "9"
+    ],
+    "answer": "B",
+    "explanation": "f(0) = 0\u00b2 + 3(0) = 0 + 0 = 0."
+  },
+  {
+    "id": "q120",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "What is the domain of f(x) = x + 4?",
+    "choices": [
+      "x > 0",
+      "x \u2265 \u22124",
+      "x \u2260 0",
+      "x \u2265 0",
+      "All real numbers"
+    ],
+    "answer": "E",
+    "explanation": "A linear function f(x) = x + 4 is defined for all real numbers. There are no restrictions."
+  },
+  {
+    "id": "q121",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "If f(x) = 4x \u2212 1 and g(x) = x + 3, what is f(2) + g(2)?",
+    "choices": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": "B",
+    "explanation": "f(2) = 4(2) \u2212 1 = 7. g(2) = 2 + 3 = 5. So f(2) + g(2) = 7 + 5 = 12."
+  },
+  {
+    "id": "q122",
+    "category": "functions",
+    "difficulty": "easy",
+    "text": "A car rental charges $30 per day plus $0.15 per mile. Which function represents the total cost C for d days and m miles?",
+    "choices": [
+      "C = 30d + 0.15m",
+      "C = 30m + 0.15d",
+      "C = 30 + 0.15(d + m)",
+      "C = (30 + 0.15)dm",
+      "C = 30d \u00d7 0.15m"
+    ],
+    "answer": "A",
+    "explanation": "The daily charge is $30 per day = 30d, and the mileage charge is $0.15 per mile = 0.15m. Total: C = 30d + 0.15m."
+  },
+  {
+    "id": "q123",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "If f(x) = 2x + 1 and g(x) = x\u00b2, what is f(g(3))?",
+    "choices": [
+      "13",
+      "17",
+      "19",
+      "21",
+      "37"
+    ],
+    "answer": "C",
+    "explanation": "First find g(3) = 3\u00b2 = 9. Then f(9) = 2(9) + 1 = 18 + 1 = 19."
+  },
+  {
+    "id": "q124",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "What is the range of f(x) = x\u00b2 + 1 for all real numbers x?",
+    "choices": [
+      "All real numbers",
+      "y > 0",
+      "y \u2265 0",
+      "y > 1",
+      "y \u2265 1"
+    ],
+    "answer": "E",
+    "explanation": "Since x\u00b2 \u2265 0 for all real x, x\u00b2 + 1 \u2265 1. The minimum value is 1 (when x = 0), so the range is y \u2265 1."
+  },
+  {
+    "id": "q125",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "If f(x) = 3x \u2212 2, what is f(f(2))?",
+    "choices": [
+      "1",
+      "4",
+      "7",
+      "10",
+      "13"
+    ],
+    "answer": "D",
+    "explanation": "f(2) = 3(2) \u2212 2 = 4. Then f(f(2)) = f(4) = 3(4) \u2212 2 = 10."
+  },
+  {
+    "id": "q126",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "A population doubles every 5 years. If the starting population is 200, which function models the population P after t years?",
+    "choices": [
+      "P = 200 + 2t",
+      "P = 200(2)^(t/5)",
+      "P = 200(5)^(t/2)",
+      "P = 400t",
+      "P = 200(2)^(5t)"
+    ],
+    "answer": "B",
+    "explanation": "Exponential growth that doubles every 5 years: P = 200 \u00d7 2^(t/5). When t = 5, P = 200 \u00d7 2 = 400. When t = 10, P = 200 \u00d7 4 = 800."
+  },
+  {
+    "id": "q127",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "If f(x) = |x \u2212 3|, what is f(1) + f(5)?",
+    "choices": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "C",
+    "explanation": "f(1) = |1 \u2212 3| = |\u22122| = 2. f(5) = |5 \u2212 3| = |2| = 2. So f(1) + f(5) = 2 + 2 = 4."
+  },
+  {
+    "id": "q128",
+    "category": "functions",
+    "difficulty": "medium",
+    "text": "Which of the following could be the equation of a function whose graph passes through (0, 5) and (2, 13)?",
+    "choices": [
+      "f(x) = 4x + 5",
+      "f(x) = 5x + 3",
+      "f(x) = 3x + 5",
+      "f(x) = 2x + 5",
+      "f(x) = 8x + 5"
+    ],
+    "answer": "A",
+    "explanation": "At x = 0, f(0) = 5, so the y-intercept is 5. At x = 2, f(2) = 13. Slope = (13\u22125)/(2\u22120) = 8/2 = 4. So f(x) = 4x + 5."
+  },
+  {
+    "id": "q129",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "If f(x) = 2x \u2212 3 and g(x) = x\u00b2 + 1, what is g(f(x))?",
+    "choices": [
+      "2x\u00b2 \u2212 1",
+      "4x\u00b2 \u2212 12x + 10",
+      "4x\u00b2 \u2212 12x + 8",
+      "2x\u00b2 \u2212 3x + 1",
+      "4x\u00b2 + 1"
+    ],
+    "answer": "B",
+    "explanation": "g(f(x)) = g(2x \u2212 3) = (2x \u2212 3)\u00b2 + 1 = 4x\u00b2 \u2212 12x + 9 + 1 = 4x\u00b2 \u2212 12x + 10."
+  },
+  {
+    "id": "q130",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "The function f(x) = \u2212(x \u2212 2)\u00b2 + 9 has a maximum value. What is it?",
+    "choices": [
+      "2",
+      "4",
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": "D",
+    "explanation": "The function is a downward-opening parabola. The vertex is at (2, 9), so the maximum value is 9."
+  },
+  {
+    "id": "q131",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "If f(x) = 3^x, what is f(x + 2) in terms of f(x)?",
+    "choices": [
+      "f(x) + 2",
+      "f(x) + 9",
+      "2f(x)",
+      "6f(x)",
+      "9f(x)"
+    ],
+    "answer": "E",
+    "explanation": "f(x + 2) = 3^(x+2) = 3^x \u00d7 3\u00b2 = 9 \u00d7 3^x = 9f(x)."
+  },
+  {
+    "id": "q132",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "For the function f(x) = (x\u00b2 \u2212 4)/(x \u2212 2), which value of x is NOT in the domain?",
+    "choices": [
+      "\u22124",
+      "\u22122",
+      "0",
+      "2",
+      "4"
+    ],
+    "answer": "D",
+    "explanation": "The denominator x \u2212 2 = 0 when x = 2. Division by zero is undefined, so x = 2 is not in the domain. (Note: x\u00b2 \u2212 4 = (x+2)(x\u22122), so the function simplifies to x + 2 for x \u2260 2.)"
+  },
+  {
+    "id": "q133",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "If f(x) = 2x + 1, what is f\u207b\u00b9(x)?",
+    "choices": [
+      "(x \u2212 1)/2",
+      "(x + 1)/2",
+      "2x \u2212 1",
+      "x/2 + 1",
+      "\u22122x \u2212 1"
+    ],
+    "answer": "A",
+    "explanation": "To find the inverse, swap x and y: x = 2y + 1. Solve for y: x \u2212 1 = 2y, so y = (x \u2212 1)/2."
+  },
+  {
+    "id": "q134",
+    "category": "functions",
+    "difficulty": "hard",
+    "text": "A ball is thrown upward with height h(t) = \u221216t\u00b2 + 48t + 4, where t is in seconds. At what time does the ball reach its maximum height?",
+    "choices": [
+      "0.5 sec",
+      "1 sec",
+      "1.5 sec",
+      "2 sec",
+      "3 sec"
+    ],
+    "answer": "C",
+    "explanation": "The maximum of h(t) = \u221216t\u00b2 + 48t + 4 occurs at t = \u2212b/(2a) = \u221248/(2\u00d7(\u221216)) = \u221248/(\u221232) = 1.5 seconds."
+  },
+  {
+    "id": "q135",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "What is the mean of the data set {4, 7, 10, 3, 6}?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "C",
+    "explanation": "Mean = (4 + 7 + 10 + 3 + 6)/5 = 30/5 = 6."
+  },
+  {
+    "id": "q136",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "A bag contains 3 red marbles, 5 blue marbles, and 2 green marbles. What is the probability of drawing a blue marble?",
+    "choices": [
+      "1/5",
+      "3/10",
+      "1/2",
+      "2/5",
+      "3/5"
+    ],
+    "answer": "C",
+    "explanation": "Total marbles = 3 + 5 + 2 = 10. P(blue) = 5/10 = 1/2."
+  },
+  {
+    "id": "q137",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "What is the mode of the data set {2, 3, 3, 5, 7, 7, 7, 9}?",
+    "choices": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": "D",
+    "explanation": "The mode is the value that appears most often. 7 appears 3 times, more than any other value."
+  },
+  {
+    "id": "q138",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "In a class of 30 students, 12 got an A on the test. What percent of the class got an A?",
+    "choices": [
+      "12%",
+      "30%",
+      "36%",
+      "40%",
+      "48%"
+    ],
+    "answer": "D",
+    "explanation": "Percent = (12/30) \u00d7 100 = 40%."
+  },
+  {
+    "id": "q139",
+    "category": "statistics",
+    "difficulty": "easy",
+    "text": "A coin is flipped 3 times. How many possible outcomes are there?",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": "D",
+    "explanation": "Each flip has 2 outcomes. For 3 flips: 2 \u00d7 2 \u00d7 2 = 2\u00b3 = 8 possible outcomes."
+  },
+  {
+    "id": "q140",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "The median of 5 numbers is 12. If four of the numbers are 5, 8, 15, and 20, what is the fifth number?",
+    "choices": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": "C",
+    "explanation": "For the median of 5 numbers to be 12, the middle number when sorted must be 12. Sorted with 12: {5, 8, 12, 15, 20}. The fifth number is 12."
+  },
+  {
+    "id": "q141",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "Two dice are rolled. What is the probability that the sum is 7?",
+    "choices": [
+      "1/12",
+      "1/9",
+      "1/6",
+      "1/4",
+      "1/3"
+    ],
+    "answer": "C",
+    "explanation": "There are 36 total outcomes. Pairs summing to 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 pairs. P = 6/36 = 1/6."
+  },
+  {
+    "id": "q142",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "The mean of 8 test scores is 85. If a 9th score of 94 is added, what is the new mean?",
+    "choices": [
+      "85",
+      "86",
+      "87",
+      "88",
+      "89"
+    ],
+    "answer": "B",
+    "explanation": "Sum of 8 scores = 8 \u00d7 85 = 680. New sum = 680 + 94 = 774. New mean = 774/9 = 86."
+  },
+  {
+    "id": "q143",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "In how many ways can 3 students be chosen from a group of 7 to form a committee?",
+    "choices": [
+      "21",
+      "35",
+      "42",
+      "120",
+      "210"
+    ],
+    "answer": "B",
+    "explanation": "This is a combination: C(7,3) = 7!/(3!\u00d74!) = (7\u00d76\u00d75)/(3\u00d72\u00d71) = 210/6 = 35."
+  },
+  {
+    "id": "q144",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "A student's test scores are 78, 82, 90, 85, and 95. What is the range?",
+    "choices": [
+      "12",
+      "13",
+      "15",
+      "17",
+      "20"
+    ],
+    "answer": "D",
+    "explanation": "Range = highest \u2212 lowest = 95 \u2212 78 = 17."
+  },
+  {
+    "id": "q145",
+    "category": "statistics",
+    "difficulty": "medium",
+    "text": "If 60% of students passed and there were 45 students total, how many did NOT pass?",
+    "choices": [
+      "15",
+      "18",
+      "20",
+      "24",
+      "27"
+    ],
+    "answer": "B",
+    "explanation": "Students who passed: 0.60 \u00d7 45 = 27. Students who did not pass: 45 \u2212 27 = 18."
+  },
+  {
+    "id": "q146",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "A bag has 4 red and 6 blue marbles. Two marbles are drawn without replacement. What is the probability both are red?",
+    "choices": [
+      "2/15",
+      "4/25",
+      "1/5",
+      "4/15",
+      "2/5"
+    ],
+    "answer": "A",
+    "explanation": "P(1st red) = 4/10. P(2nd red | 1st red) = 3/9 = 1/3. P(both red) = (4/10)(1/3) = 4/30 = 2/15."
+  },
+  {
+    "id": "q147",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "In how many different ways can 5 books be arranged on a shelf?",
+    "choices": [
+      "5",
+      "10",
+      "25",
+      "60",
+      "120"
+    ],
+    "answer": "E",
+    "explanation": "This is a permutation of 5 items: 5! = 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1 = 120."
+  },
+  {
+    "id": "q148",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "The mean of a data set is 50 and the standard deviation is 8. Using the empirical rule, approximately what percent of data falls between 34 and 66?",
+    "choices": [
+      "68%",
+      "90%",
+      "95%",
+      "97.5%",
+      "99.7%"
+    ],
+    "answer": "C",
+    "explanation": "34 = 50 \u2212 2(8) and 66 = 50 + 2(8). This is within 2 standard deviations of the mean. By the empirical rule, approximately 95% of data falls within 2 standard deviations."
+  },
+  {
+    "id": "q149",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "A committee of 2 is chosen from 4 men and 3 women. What is the probability the committee has exactly 1 man and 1 woman?",
+    "choices": [
+      "4/7",
+      "12/21",
+      "2/7",
+      "1/2",
+      "12/42"
+    ],
+    "answer": "B",
+    "explanation": "Total ways to choose 2 from 7: C(7,2) = 21. Ways to choose 1 man and 1 woman: C(4,1) \u00d7 C(3,1) = 4 \u00d7 3 = 12. P = 12/21."
+  },
+  {
+    "id": "q150",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "The scores on a test have a mean of 72. If a student scored 85, and the standard deviation is 6.5, what is the z-score of this student?",
+    "choices": [
+      "1.5",
+      "2.0",
+      "2.5",
+      "13",
+      "\u22122.0"
+    ],
+    "answer": "B",
+    "explanation": "z = (x \u2212 mean)/SD = (85 \u2212 72)/6.5 = 13/6.5 = 2.0."
+  },
+  {
+    "id": "q151",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "A spinner has sections numbered 1 through 8. What is the probability of spinning a prime number OR an even number?",
+    "choices": [
+      "3/8",
+      "1/2",
+      "5/8",
+      "3/4",
+      "7/8"
+    ],
+    "answer": "E",
+    "explanation": "Primes in 1\u20138: {2, 3, 5, 7}. Evens: {2, 4, 6, 8}. Union: {2, 3, 4, 5, 6, 7, 8} = 7 values. P = 7/8."
+  },
+  {
+    "id": "q152",
+    "category": "statistics",
+    "difficulty": "hard",
+    "text": "A survey found that 40% of people prefer coffee, 35% prefer tea, and 25% prefer neither. If 500 people were surveyed, how many prefer coffee but not tea?",
+    "choices": [
+      "125",
+      "175",
+      "200",
+      "225",
+      "275"
+    ],
+    "answer": "C",
+    "explanation": "40% of 500 = 200 people prefer coffee. Since coffee and tea preferences don't overlap (they add to 75%, and 25% prefer neither), all 200 coffee-preferrers prefer coffee but not tea."
+  }
+]

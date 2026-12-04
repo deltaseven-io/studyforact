@@ -1,0 +1,478 @@
+<!DOCTYPE html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-R844L9265X"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-R844L9265X');</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Study Plan — ACT Math Practice</title><meta name="description" content="Personalized ACT Math study plan based on your diagnostic results. Scaffolded practice questions from easy to hard."><style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#fff;color:#2d3748;line-height:1.7}
+.container{max-width:800px;margin:0 auto;padding:20px 24px}
+header{background:linear-gradient(135deg,#1a3a4a 0%,#2d6a7a 100%);color:#fff;padding:28px 0;text-align:center}
+header .container{display:flex;align-items:center;justify-content:space-between}
+header h1{font-size:1.4rem;font-weight:700;letter-spacing:-0.3px}
+header a{color:rgba(255,255,255,.7);text-decoration:none;font-size:.9rem;transition:color .2s}
+header a:hover{color:#fff}
+
+/* Category tabs */
+.cat-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0;justify-content:center}
+.cat-tab{padding:10px 18px;border-radius:10px;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .2s;border:2px solid #e2e8f0;background:#fff;color:#2d3748}
+.cat-tab:hover{border-color:#1a3a4a;background:#f0f7fa}
+.cat-tab.active{background:#1a3a4a;color:#fff;border-color:#1a3a4a}
+.cat-tab .badge{display:inline-block;background:rgba(255,255,255,.2);padding:1px 8px;border-radius:10px;font-size:.75rem;margin-left:6px}
+.cat-tab.active .badge{background:rgba(255,255,255,.3)}
+
+/* Progress */
+.session-progress{background:#f8f9fa;border-radius:12px;padding:20px;margin:20px 0;border:1px solid #e2e8f0}
+.session-progress h3{font-size:1rem;color:#1a3a4a;margin-bottom:12px;text-align:center}
+.progress-row{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.progress-label{min-width:140px;font-size:.85rem;font-weight:600;color:#2d3748}
+.progress-bar{flex:1;background:#e2e8f0;border-radius:8px;height:20px;overflow:hidden}
+.progress-fill{height:100%;border-radius:8px;transition:width .5s;background:linear-gradient(90deg,#28a745,#2d6a7a)}
+.progress-pct{min-width:50px;text-align:right;font-size:.85rem;font-weight:700;color:#1a3a4a}
+
+/* Difficulty indicator */
+.difficulty-banner{text-align:center;margin:16px 0;padding:12px;border-radius:10px;font-weight:600;font-size:.95rem}
+.difficulty-banner.easy{background:#d4edda;color:#155724;border:1px solid #c3e6cb}
+.difficulty-banner.medium{background:#fff3cd;color:#856404;border:1px solid #ffeeba}
+.difficulty-banner.hard{background:#f8d7da;color:#721c24;border:1px solid #f5c6cb}
+
+/* Questions */
+.question{background:#fff;border-radius:12px;padding:24px;margin-bottom:20px;border:1px solid #e2e8f0;transition:border-color .2s}
+.question:hover{border-color:#cbd5e0}
+.question p{margin-bottom:14px;font-size:1.05rem}
+.question p b{color:#1a3a4a;font-size:1.1rem;margin-right:2px}
+.choices{list-style:none}
+.choices li{padding:10px 14px;margin:6px 0;border-radius:8px;cursor:pointer;transition:all .2s;border:2px solid transparent}
+.choices li:hover{background:#f0f7fa}
+.choices li.selected{background:#d1ecf1;border-color:#bee5eb}
+.choices li.correct{background:#d4edda;border-color:#28a745}
+.choices li.wrong{background:#f8d7da;border-color:#dc3545}
+.choices li.show-correct{background:#d4edda;border-color:#28a745}
+.explanation{background:#f0f7ff;border-left:4px solid #1a3a4a;padding:14px 18px;margin-top:14px;border-radius:0 8px 8px 0;font-size:.95rem;color:#444;display:none}
+.explanation.show{display:block}
+.explanation strong{color:#1a3a4a}
+.result-tag{display:inline-block;padding:2px 10px;border-radius:12px;font-size:.8rem;font-weight:600;margin-left:8px}
+.result-tag.correct{background:#d4edda;color:#155724}
+.result-tag.wrong{background:#f8d7da;color:#721c24}
+
+.submit-wrap{text-align:center;margin:24px 0}
+.submit-btn{display:inline-block;padding:14px 40px;background:linear-gradient(135deg,#1a3a4a,#2d6a7a);color:#fff;border:none;border-radius:12px;font-size:1.1rem;cursor:pointer;font-weight:600;font-family:inherit;transition:all .25s}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(26,58,74,.25)}
+.submit-btn:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* Score box */
+.score-box{background:#fff;border-radius:12px;padding:28px;margin:20px 0;text-align:center;border:1px solid #e2e8f0;box-shadow:0 4px 20px rgba(0,0,0,.06);display:none}
+.score-box h2{font-size:1.3rem;margin-bottom:8px;color:#1a3a4a}
+.score-box .pct{font-size:3rem;font-weight:700}
+.score-box .pct.good{color:#28a745}
+.score-box .pct.ok{color:#e6a817}
+.score-box .pct.bad{color:#dc3545}
+.score-box .detail{color:#666;margin-top:4px;font-size:.95rem}
+
+/* Nav */
+.nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:36px 0}
+.nav a,.nav button{display:inline-block;padding:10px 24px;background:linear-gradient(135deg,#1a3a4a,#2d6a7a);color:#fff;text-decoration:none;border-radius:10px;font-weight:500;font-size:.95rem;transition:all .25s;border:none;cursor:pointer;font-family:inherit}
+.nav a:hover,.nav button:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(26,58,74,.25)}
+.nav .secondary{background:#fff;color:#1a3a4a;border:2px solid #1a3a4a}
+.nav .secondary:hover{background:#f0f7fa}
+
+/* Loading */
+.loading{text-align:center;padding:60px 0;color:#8899a4}
+.loading .spinner{display:inline-block;width:40px;height:40px;border:3px solid #e2e8f0;border-top:3px solid #1a3a4a;border-radius:50%;animation:spin .8s linear infinite;margin-bottom:16px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Empty state */
+.empty-state{text-align:center;padding:60px 0}
+.empty-state h2{font-size:1.5rem;color:#1a3a4a;margin-bottom:12px}
+.empty-state p{color:#555;margin-bottom:24px;max-width:480px;margin-left:auto;margin-right:auto}
+
+.tutor-cta{background:#f8f9fa;border:2px solid #1a3a4a;border-radius:12px;padding:24px;text-align:center;margin:32px 0}
+.tutor-cta h4{color:#1a3a4a;font-size:1.05rem;margin-bottom:6px}
+.tutor-cta p{color:#555;font-size:.92rem;margin-bottom:12px}
+.tutor-cta a{color:#1a3a4a;font-weight:600}
+
+footer{text-align:center;padding:36px 24px;color:#8899a4;font-size:.85rem;border-top:1px solid #e2e8f0;margin-top:40px}
+
+@media(max-width:600px){
+  .cat-tabs{gap:6px}
+  .cat-tab{padding:8px 12px;font-size:.8rem}
+  .progress-label{min-width:100px;font-size:.8rem}
+  header h1{font-size:1.1rem}
+}
+</style></head><body>
+
+<header>
+<div class="container">
+  <a href="diagnostic.html">&larr; Diagnostic</a>
+  <h1>Study Plan</h1>
+  <a href="index.html">All Tests</a>
+</div>
+</header>
+
+<div class="container">
+
+<div id="loading" class="loading">
+  <div class="spinner"></div>
+  <p>Loading your study plan...</p>
+</div>
+
+<div id="empty-state" class="empty-state" style="display:none">
+  <h2>No Study Plan Yet</h2>
+  <p>Take the diagnostic assessment first to get a personalized study plan based on your strengths and weaknesses.</p>
+  <div class="nav">
+    <a href="diagnostic.html">Take the Diagnostic</a>
+  </div>
+</div>
+
+<div id="study-plan" style="display:none">
+  <div id="cat-tabs" class="cat-tabs"></div>
+  <div id="session-progress" class="session-progress" style="display:none">
+    <h3>Session Progress</h3>
+    <div id="progress-rows"></div>
+  </div>
+  <div id="difficulty-banner" class="difficulty-banner" style="display:none"></div>
+  <div id="score-box" class="score-box"></div>
+  <div id="questions-area"></div>
+  <div id="submit-area" class="submit-wrap" style="display:none">
+    <button class="submit-btn" id="check-btn" onclick="checkAnswers()">Check Answers</button>
+  </div>
+  <div id="next-area" class="nav" style="display:none"></div>
+</div>
+
+<div class="tutor-cta" id="tutor-cta" style="display:none">
+  <h4>Struggling with a category?</h4>
+  <p>A tutor can walk through these exact problem types with you, step by step.</p>
+  <a href="https://deltaseven.io" target="_blank">Learn about 1-on-1 tutoring &rarr;</a>
+</div>
+
+</div>
+
+<footer><div class="container">ACT Math Practice &middot; Study Plan</div></footer>
+
+<script>
+const CAT_NAMES = {
+  'algebra': 'Algebra',
+  'functions': 'Functions',
+  'geometry': 'Geometry',
+  'statistics': 'Statistics & Probability',
+  'number-quantity': 'Number & Quantity'
+};
+
+const CAT_ORDER = ['algebra','functions','geometry','statistics','number-quantity'];
+const QUESTIONS_PER_SET = 8;
+
+let questionBank = [];
+let currentCat = null;
+let currentDifficulty = null;
+let currentQuestions = [];
+let sessionResults = {}; // {cat: {easy:{correct,total}, medium:{...}, hard:{...}}}
+let checked = false;
+
+// Parse URL params
+function getParams(){
+  var p = new URLSearchParams(window.location.search);
+  return {
+    cats: p.get('cats') ? p.get('cats').split(',') : null,
+    difficulty: p.get('difficulty') || 'scaffolded'
+  };
+}
+
+// Load question bank
+async function init(){
+  try {
+    var resp = await fetch('data/math-questions.json');
+    questionBank = await resp.json();
+  } catch(e) {
+    document.getElementById('loading').innerHTML = '<p style="color:#dc3545">Error loading questions. Please refresh.</p>';
+    return;
+  }
+
+  document.getElementById('loading').style.display = 'none';
+
+  var params = getParams();
+  var cats = params.cats;
+
+  // If no cats specified, check localStorage for diagnostic results
+  if(!cats){
+    try {
+      var latest = JSON.parse(localStorage.getItem('actdiag_latest'));
+      if(latest && latest.categories){
+        cats = [];
+        Object.keys(latest.categories).forEach(function(k){
+          if(latest.categories[k].pct < 67) cats.push(k);
+        });
+        if(cats.length === 0){
+          // All strong - offer all categories
+          cats = CAT_ORDER.slice();
+        }
+      }
+    }catch(e){}
+  }
+
+  if(!cats || cats.length === 0){
+    document.getElementById('empty-state').style.display = 'block';
+    return;
+  }
+
+  // Initialize session results
+  cats.forEach(function(c){
+    sessionResults[c] = {easy:{correct:0,total:0},medium:{correct:0,total:0},hard:{correct:0,total:0}};
+  });
+
+  document.getElementById('study-plan').style.display = 'block';
+  document.getElementById('tutor-cta').style.display = 'block';
+  buildCatTabs(cats);
+
+  // Start with first category
+  selectCategory(cats[0], params.difficulty === 'hard' ? 'hard' : 'easy');
+}
+
+function buildCatTabs(cats){
+  var tabsEl = document.getElementById('cat-tabs');
+  tabsEl.innerHTML = '';
+  cats.forEach(function(cat){
+    var tab = document.createElement('div');
+    tab.className = 'cat-tab' + (cat === currentCat ? ' active' : '');
+    tab.id = 'tab-' + cat;
+    var count = questionBank.filter(function(q){ return q.category === cat; }).length;
+    tab.innerHTML = CAT_NAMES[cat] + '<span class="badge">' + count + '</span>';
+    tab.onclick = function(){ selectCategory(cat, 'easy'); };
+    tabsEl.appendChild(tab);
+  });
+}
+
+function selectCategory(cat, difficulty){
+  currentCat = cat;
+  currentDifficulty = difficulty || 'easy';
+  checked = false;
+
+  // Update tab styling
+  document.querySelectorAll('.cat-tab').forEach(function(t){
+    t.classList.remove('active');
+  });
+  var activeTab = document.getElementById('tab-' + cat);
+  if(activeTab) activeTab.classList.add('active');
+
+  loadQuestions();
+}
+
+function loadQuestions(){
+  var pool = questionBank.filter(function(q){
+    return q.category === currentCat && q.difficulty === currentDifficulty;
+  });
+
+  // Shuffle
+  for(var i = pool.length - 1; i > 0; i--){
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+  }
+
+  currentQuestions = pool.slice(0, QUESTIONS_PER_SET);
+
+  // Show difficulty banner
+  var banner = document.getElementById('difficulty-banner');
+  var diffLabel = currentDifficulty.charAt(0).toUpperCase() + currentDifficulty.slice(1);
+  banner.className = 'difficulty-banner ' + currentDifficulty;
+  banner.textContent = CAT_NAMES[currentCat] + ' — ' + diffLabel + ' (' + currentQuestions.length + ' questions)';
+  banner.style.display = 'block';
+
+  // Hide score box
+  document.getElementById('score-box').style.display = 'none';
+
+  // Render questions
+  renderQuestions();
+  updateProgressDisplay();
+}
+
+function renderQuestions(){
+  var area = document.getElementById('questions-area');
+  area.innerHTML = '';
+  checked = false;
+
+  if(currentQuestions.length === 0){
+    area.innerHTML = '<div class="empty-state"><h2>No more questions</h2><p>You\'ve completed all available ' + currentDifficulty + ' questions in this category. Try the next difficulty level or another category.</p></div>';
+    document.getElementById('submit-area').style.display = 'none';
+    showNextOptions();
+    return;
+  }
+
+  currentQuestions.forEach(function(q, idx){
+    var qNum = idx + 1;
+    var letters = qNum % 2 === 1 ? ['A','B','C','D','E'] : ['F','G','H','J','K'];
+
+    var div = document.createElement('div');
+    div.className = 'question';
+    div.setAttribute('data-answer', q.answer);
+    div.setAttribute('data-id', q.id);
+
+    var choicesHTML = '<ul class="choices">';
+    q.choices.forEach(function(c, ci){
+      choicesHTML += '<li>' + letters[ci] + '. ' + c + '</li>';
+    });
+    choicesHTML += '</ul>';
+
+    div.innerHTML = '<p><b>' + qNum + '.</b> ' + q.text + '</p>' + choicesHTML + '<div class="explanation"><strong>' + q.answer + '.</strong> ' + q.explanation + '</div>';
+    area.appendChild(div);
+  });
+
+  // Add click handlers
+  area.querySelectorAll('.choices li').forEach(function(li){
+    li.addEventListener('click', function(){
+      if(checked) return;
+      var siblings = this.parentElement.querySelectorAll('li');
+      siblings.forEach(function(s){ s.classList.remove('selected'); });
+      this.classList.add('selected');
+    });
+  });
+
+  document.getElementById('submit-area').style.display = 'block';
+  document.getElementById('check-btn').disabled = false;
+  document.getElementById('next-area').style.display = 'none';
+
+  window.scrollTo(0, document.getElementById('difficulty-banner').offsetTop - 80);
+}
+
+function checkAnswers(){
+  if(checked) return;
+  checked = true;
+  document.getElementById('check-btn').disabled = true;
+
+  var correct = 0;
+  var total = currentQuestions.length;
+
+  document.querySelectorAll('#questions-area .question').forEach(function(qDiv, idx){
+    var qNum = idx + 1;
+    var ansLetter = qDiv.getAttribute('data-answer');
+    var letters = qNum % 2 === 1 ? ['A','B','C','D','E'] : ['F','G','H','J','K'];
+    var correctIdx = letters.indexOf(ansLetter);
+    var choices = qDiv.querySelectorAll('.choices li');
+    var selected = qDiv.querySelector('.choices li.selected');
+
+    if(selected){
+      var selIdx = Array.from(choices).indexOf(selected);
+      if(selIdx === correctIdx){
+        correct++;
+        selected.classList.add('correct');
+        var tag = document.createElement('span');
+        tag.className = 'result-tag correct';
+        tag.textContent = 'Correct';
+        qDiv.querySelector('p').appendChild(tag);
+      } else {
+        selected.classList.add('wrong');
+        choices[correctIdx].classList.add('show-correct');
+        var tag = document.createElement('span');
+        tag.className = 'result-tag wrong';
+        tag.textContent = 'Wrong';
+        qDiv.querySelector('p').appendChild(tag);
+      }
+    } else {
+      choices[correctIdx].classList.add('show-correct');
+      var tag = document.createElement('span');
+      tag.className = 'result-tag wrong';
+      tag.textContent = 'Skipped';
+      qDiv.querySelector('p').appendChild(tag);
+    }
+
+    var exp = qDiv.querySelector('.explanation');
+    if(exp) exp.classList.add('show');
+    choices.forEach(function(li){ li.style.pointerEvents = 'none'; });
+  });
+
+  // Update session results
+  var sr = sessionResults[currentCat][currentDifficulty];
+  sr.correct += correct;
+  sr.total += total;
+
+  // Show score
+  var pct = Math.round(correct / total * 100);
+  var scoreBox = document.getElementById('score-box');
+  scoreBox.style.display = 'block';
+  scoreBox.innerHTML = '<h2>' + CAT_NAMES[currentCat] + ' — ' + currentDifficulty.charAt(0).toUpperCase() + currentDifficulty.slice(1) + '</h2><div class="pct ' + (pct >= 70 ? 'good' : pct >= 50 ? 'ok' : 'bad') + '">' + pct + '%</div><div class="detail">' + correct + ' of ' + total + ' correct</div>';
+
+  updateProgressDisplay();
+  showNextOptions();
+
+  window.scrollTo(0, scoreBox.offsetTop - 80);
+}
+
+function showNextOptions(){
+  var nextArea = document.getElementById('next-area');
+  nextArea.style.display = 'flex';
+  nextArea.innerHTML = '';
+
+  var difficulties = ['easy','medium','hard'];
+  var currentIdx = difficulties.indexOf(currentDifficulty);
+
+  // "More of this difficulty" button
+  var morePool = questionBank.filter(function(q){
+    return q.category === currentCat && q.difficulty === currentDifficulty;
+  });
+  if(morePool.length > QUESTIONS_PER_SET){
+    var moreBtn = document.createElement('button');
+    moreBtn.className = 'secondary';
+    moreBtn.textContent = 'More ' + currentDifficulty.charAt(0).toUpperCase() + currentDifficulty.slice(1);
+    moreBtn.onclick = function(){ loadQuestions(); };
+    nextArea.appendChild(moreBtn);
+  }
+
+  // "Next difficulty" button (scaffolded progression)
+  if(currentIdx < difficulties.length - 1){
+    var nextDiff = difficulties[currentIdx + 1];
+    var nextBtn = document.createElement('button');
+    nextBtn.textContent = 'Level Up: ' + nextDiff.charAt(0).toUpperCase() + nextDiff.slice(1) + ' →';
+    nextBtn.onclick = function(){ selectCategory(currentCat, nextDiff); };
+    nextArea.appendChild(nextBtn);
+  }
+
+  // Next category button
+  var cats = Object.keys(sessionResults);
+  var catIdx = cats.indexOf(currentCat);
+  if(catIdx < cats.length - 1){
+    var nextCat = cats[catIdx + 1];
+    var catBtn = document.createElement('button');
+    catBtn.className = 'secondary';
+    catBtn.textContent = 'Next: ' + CAT_NAMES[nextCat];
+    catBtn.onclick = function(){ selectCategory(nextCat, 'easy'); };
+    nextArea.appendChild(catBtn);
+  }
+
+  // Retake diagnostic
+  var diagBtn = document.createElement('a');
+  diagBtn.href = 'diagnostic.html';
+  diagBtn.className = 'secondary';
+  diagBtn.textContent = 'Retake Diagnostic';
+  nextArea.appendChild(diagBtn);
+}
+
+function updateProgressDisplay(){
+  var progressEl = document.getElementById('session-progress');
+  var rows = document.getElementById('progress-rows');
+
+  var hasSomeResults = false;
+  Object.keys(sessionResults).forEach(function(cat){
+    var r = sessionResults[cat];
+    if(r.easy.total > 0 || r.medium.total > 0 || r.hard.total > 0) hasSomeResults = true;
+  });
+
+  if(!hasSomeResults){
+    progressEl.style.display = 'none';
+    return;
+  }
+
+  progressEl.style.display = 'block';
+  rows.innerHTML = '';
+
+  Object.keys(sessionResults).forEach(function(cat){
+    var r = sessionResults[cat];
+    var totalCorrect = r.easy.correct + r.medium.correct + r.hard.correct;
+    var totalQ = r.easy.total + r.medium.total + r.hard.total;
+    if(totalQ === 0) return;
+    var pct = Math.round(totalCorrect / totalQ * 100);
+
+    var row = document.createElement('div');
+    row.className = 'progress-row';
+    row.innerHTML = '<div class="progress-label">' + CAT_NAMES[cat] + '</div>' +
+      '<div class="progress-bar"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
+      '<div class="progress-pct">' + totalCorrect + '/' + totalQ + '</div>';
+    rows.appendChild(row);
+  });
+}
+
+init();
+</script>
+</body></html>
