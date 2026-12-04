@@ -293,7 +293,7 @@ function renderQuestions(){
 
   currentQuestions.forEach(function(q, idx){
     var qNum = idx + 1;
-    var letters = qNum % 2 === 1 ? ['A','B','C','D','E'] : ['F','G','H','J','K'];
+    var letters = ['A','B','C','D','E'];
 
     var div = document.createElement('div');
     div.className = 'question';
@@ -338,7 +338,7 @@ function checkAnswers(){
   document.querySelectorAll('#questions-area .question').forEach(function(qDiv, idx){
     var qNum = idx + 1;
     var ansLetter = qDiv.getAttribute('data-answer');
-    var letters = qNum % 2 === 1 ? ['A','B','C','D','E'] : ['F','G','H','J','K'];
+    var letters = ['A','B','C','D','E'];
     var correctIdx = letters.indexOf(ansLetter);
     var choices = qDiv.querySelectorAll('.choices li');
     var selected = qDiv.querySelector('.choices li.selected');

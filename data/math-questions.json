@@ -11,8 +11,8 @@
       "x< \u20131 or x> 2",
       "No solutions are possible."
     ],
-    "answer": "J",
-    "explanation": "J. Begin by treating the inequality x2\u2013 x\u2013 2 > 0 as if it were an equation. Factor to find the zeros: x2\u2013 x\u2013 2  =  0 (x+ 1)(x\u2013 2)  =  0 x =  \u20131 and x =  2 The graph of this function is a parabola that crosses the x-axis at \u20131 and 2. This graph is concave up because the coefficient of the x2term (that is, a) is positive. The parabola dips below the x-axis when \u20131 < x < 2, so these values do not satisfy the equation. Therefore, the correct answer is Choice (J). (If you doubt this answer, note that when x =  0, x2\u2013 x\u2013 2  =  \u20132, which is less than 0. So 0 is notin the solution set.)"
+    "answer": "D",
+    "explanation": "D. Begin by treating the inequality x2\u2013 x\u2013 2 > 0 as if it were an equation. Factor to find the zeros: x2\u2013 x\u2013 2  =  0 (x+ 1)(x\u2013 2)  =  0 x =  \u20131 and x =  2 The graph of this function is a parabola that crosses the x-axis at \u20131 and 2. This graph is concave up because the coefficient of the x2term (that is, a) is positive. The parabola dips below the x-axis when \u20131 < x < 2, so these values do not satisfy the equation. Therefore, the correct answer is Choice (J). (If you doubt this answer, note that when x =  0, x2\u2013 x\u2013 2  =  \u20132, which is less than 0. So 0 is notin the solution set.)"
   },
   {
     "id": "q2",
@@ -26,8 +26,8 @@
       "between 1,500 and 2,000",
       "more than 2,000"
     ],
-    "answer": "K",
-    "explanation": "K. Anthony completed 30 push-ups the first day, 33 the second day, 36 the third day, and so on. Make a chart as follows: 1 2 3 4 5 . . . 10 . . . 15 . . . 20 . . . 25 . . . 30 30 33 36 39 42 57 72 87 102 117 To save time adding all these numbers, notice that the total of the first and 30th numbers is 30 + 117  =  147. This total is the same for the 2nd and 29th, the 3rd and 28th, and so on all the way to the 15th and 16th. Therefore, you have 15 pairings of days on which Anthony completed 147 pushups. You can simply multiply to find the total: 147 \u00d715  =  2,205."
+    "answer": "E",
+    "explanation": "E. Anthony completed 30 push-ups the first day, 33 the second day, 36 the third day, and so on. Make a chart as follows: 1 2 3 4 5 . . . 10 . . . 15 . . . 20 . . . 25 . . . 30 30 33 36 39 42 57 72 87 102 117 To save time adding all these numbers, notice that the total of the first and 30th numbers is 30 + 117  =  147. This total is the same for the 2nd and 29th, the 3rd and 28th, and so on all the way to the 15th and 16th. Therefore, you have 15 pairings of days on which Anthony completed 147 pushups. You can simply multiply to find the total: 147 \u00d715  =  2,205."
   },
   {
     "id": "q3",
@@ -41,7 +41,7 @@
       "98",
       "40"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "The correct answer is G. The easiest way to solve this problem is to draw a picture similar to the one below. Since the route heads straight north from Hermansville for 120 miles to Jamestown, and then straight west for 80 miles to Melville, the turn at Jamestown creates a right angle. If a straight, flat road existed between Hermansville and Melville, it would form the hypotenuse of a right triangle with legs 80 and 120. Using the Pythagorean Theorem (c2  =  a2 + b2), you can see that the distance of this straight route from Hermansville to Melville would be:"
   },
   {
@@ -56,7 +56,7 @@
       "-27",
       "-81"
     ],
-    "answer": "F",
+    "answer": "A",
     "explanation": "The correct answer is F. To find (a - b)<sup>4</sup> given b  =  a + 3, substitute a + 3 for b, as follows: If you get stuck on this one, you can try choosing a specific value for a, such as 2. Then b  =  5 and (a - b)<sup>4</sup>  =  (2 - 5)<sup>4</sup>  =  81. If you selected answer choice K, you might have gotten -3 for (a - b), but solved -(34) instead of (- 3)4, thus arriving at an answer of -81. Remember that when you have an even numbered exponent, you can eliminate negative answer choices."
   },
   {
@@ -86,8 +86,8 @@
       "560",
       "600"
     ],
-    "answer": "H",
-    "explanation": "H. Jot down how many people Noreen registered on each day: 30 34 38 42 46 50 54 58 62 66 To save time adding all these numbers, notice that the total of the first and 10th numbers is 30 + 66  =  96. This total is the same for the 2nd and 9th, the 3rd and 8th, the 4th and 7th, and the 5th and 6th. Therefore, you have five pairings of days on which Noreen registered 96 people. You can simply multiply to find the total: 96 \u00d75  =  480"
+    "answer": "C",
+    "explanation": "C. Jot down how many people Noreen registered on each day: 30 34 38 42 46 50 54 58 62 66 To save time adding all these numbers, notice that the total of the first and 10th numbers is 30 + 66  =  96. This total is the same for the 2nd and 9th, the 3rd and 8th, the 4th and 7th, and the 5th and 6th. Therefore, you have five pairings of days on which Noreen registered 96 people. You can simply multiply to find the total: 96 \u00d75  =  480"
   },
   {
     "id": "q7",
@@ -101,8 +101,8 @@
       "3.75",
       "4.25"
     ],
-    "answer": "F",
-    "explanation": "F. To begin, isolate the absolute value on one side of the equation: |5m\u2013 11| \u2013 3m =  9 |5m\u2013 11|  =  9 + 3m Next, split the equation into two separate equations and remove the absolute value bars: 5m\u2013 11  =  9 + 3m 5m\u2013 11  =  \u2013(9 + 3m) Solve both equations for m: 5m =  20 + 3m5m\u2013 11  =  \u20139 \u2013 3m 2m =  20 5m =  2 \u2013 3m m =  10 8m =  2 m =  0.25 The product of these two values is 10 \u00d70.25  =  2.5."
+    "answer": "A",
+    "explanation": "A. To begin, isolate the absolute value on one side of the equation: |5m\u2013 11| \u2013 3m =  9 |5m\u2013 11|  =  9 + 3m Next, split the equation into two separate equations and remove the absolute value bars: 5m\u2013 11  =  9 + 3m 5m\u2013 11  =  \u2013(9 + 3m) Solve both equations for m: 5m =  20 + 3m5m\u2013 11  =  \u20139 \u2013 3m 2m =  20 5m =  2 \u2013 3m m =  10 8m =  2 m =  0.25 The product of these two values is 10 \u00d70.25  =  2.5."
   },
   {
     "id": "q8",
@@ -131,7 +131,7 @@
       "3m^2 + 3mn - 2n^2",
       "3m^3 - 3mn + m^2n - n^2"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. Since this problem requires you to multiply two binomials, you can utilize the FOIL (First, Outside, Inside, Last) method to multiply the expressions. First: (3m)(m2)  =  3m3 Outside: (3m)(-n)  =  -3mn Inside: (n)(m2)  =  m2n Last: (n)(-n)  =  -n2 Finally, add all these terms up to come up with your final answer. (3m + n)(m2 - n)  =  3m3 - 3mn + m2n -n2."
   },
   {
@@ -146,7 +146,7 @@
       "50",
       "120"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. Think of each shift as a spot to be filled: __\u00d7__\u00d7__\u00d7__\u00d7__. In each spot there are only a certain number of available workers. For example, the first spot can have any of the 5 volunteers working, leaving 4 possible workers for the next shift, and so on. Therefore, the number of possible arrangements of volunteers is 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1  =  5!, or 120."
   },
   {
@@ -221,7 +221,7 @@
       "$158.00",
       "$143.60"
     ],
-    "answer": "J",
+    "answer": "D",
     "explanation": "The correct answer is J. You are given that a computer repair person charges $50.00 per hour, plus an additional mileage fee which varies directly with the square root of the number of miles traveled. Therefore, the total fee can be expressed as , where h is the number of hours worked, m is the number of miles traveled, and k is some constant. Since one hour plus 25 miles traveled costs $140, . Since 140  =  50 + 5k, k  =  18. The total amount charged for one hour plus 36 miles traveled is ."
   },
   {
@@ -236,7 +236,7 @@
       "39 \u00d7 38 \u00d7 37 \u00d7 36",
       "40 \u00d7 39 \u00d7 38 \u00d7 37"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. To solve this problem, multiply the number of possibilities in each officer position. Since the league selects its 4 officers by first selecting the president, then the vice president, then the secretary, then the treasurer, there are 40 possibilities for president, 39 possibilities for vice president, 38 possibilities for secretary, and 37 possibilities for treasurer. The total number of different possibilities for the election is therefore 40 \u00d7 39 \u00d7 38 \u00d7 37."
   },
   {
@@ -251,8 +251,8 @@
       "8 miles per hour",
       "7.5 miles per hour"
     ],
-    "answer": "G",
-    "explanation": "G.Doug runs 2 miles an hour faster than Matt, so let Matt\u2019s speed equal xmiles per hour. Then Doug\u2019s speed equals x + 2 miles per hour. Each lap is one-quarter of a mile, so Doug runs 1.5 miles in the time it takes Matt to run 1.25 miles. Place this information in a chart: The two boys took the same amount of time from the time Doug started, so make an equation by setting the two times in the chart equal to each other, and then solve for x: So Matt ran at 10 miles per hour."
+    "answer": "B",
+    "explanation": "B.Doug runs 2 miles an hour faster than Matt, so let Matt\u2019s speed equal xmiles per hour. Then Doug\u2019s speed equals x + 2 miles per hour. Each lap is one-quarter of a mile, so Doug runs 1.5 miles in the time it takes Matt to run 1.25 miles. Place this information in a chart: The two boys took the same amount of time from the time Doug started, so make an equation by setting the two times in the chart equal to each other, and then solve for x: So Matt ran at 10 miles per hour."
   },
   {
     "id": "q18",
@@ -266,7 +266,7 @@
       "$21.84",
       "$19.50"
     ],
-    "answer": "H",
+    "answer": "C",
     "explanation": "The correct answer is H. To solve this problem, recognize that the $39 price of the sneakers is 30 percent more than the amount it costs the store to purchase one pair of the sneakers. This can be represented as 130%, or 1.3. Thus, the price that the store pays for the sneakers is $39/1.3, or $30. At the end of the year sales associates get 20% off of this $30 price, therefore paying 80% of the price the shoe store pays. The cost to the employees is $30 \u00d7 0.80, or $24."
   },
   {
@@ -311,8 +311,8 @@
       "7.5 miles per hour",
       "8 miles per hour"
     ],
-    "answer": "K",
-    "explanation": "K. If you let xbe the speed at which Angela ran, you can let x\u2013 4 be the speed at which Angela and Kathleen walked. The distance in each direction was 2 miles, and the total time was 45 minutes, which is of an hour. Place all of this information into a Rate-Time-Distance chart: Rate \u00d7Time  =  Distance, so, in your chart, calculate Time  =  Distance \u00f7 Rate: Adding the Time column, set up the following equation: Use x(x\u2013 4) as a common denominator on the left side of the equation to add the two fractions and simplify: Now cross-multiply and simplify again: 4(4x \u2013 8)  =  3(x2\u2013 4x) 16x\u2013 32  =  3x2\u2013 12x 0  =  3x2\u2013 28x+ 32 Solve the resulting quadratic equation for xusing either factoring or the quadratic formula (I use factoring): (3x\u2013 4)(x\u2013 8)  =  0 3x\u2013 4  =  0 x\u2013 8  =  0 The first equation solves for x as a number that\u2019s less than 4 (), which isn\u2019t correct in the context of the question because their speed on the way back would be negative. The seco[TRUNCATED]"
+    "answer": "E",
+    "explanation": "E. If you let xbe the speed at which Angela ran, you can let x\u2013 4 be the speed at which Angela and Kathleen walked. The distance in each direction was 2 miles, and the total time was 45 minutes, which is of an hour. Place all of this information into a Rate-Time-Distance chart: Rate \u00d7Time  =  Distance, so, in your chart, calculate Time  =  Distance \u00f7 Rate: Adding the Time column, set up the following equation: Use x(x\u2013 4) as a common denominator on the left side of the equation to add the two fractions and simplify: Now cross-multiply and simplify again: 4(4x \u2013 8)  =  3(x2\u2013 4x) 16x\u2013 32  =  3x2\u2013 12x 0  =  3x2\u2013 28x+ 32 Solve the resulting quadratic equation for xusing either factoring or the quadratic formula (I use factoring): (3x\u2013 4)(x\u2013 8)  =  0 3x\u2013 4  =  0 x\u2013 8  =  0 The first equation solves for x as a number that\u2019s less than 4 (), which isn\u2019t correct in the context of the question because their speed on the way back would be negative. The seco[TRUNCATED]"
   },
   {
     "id": "q22",
@@ -341,8 +341,8 @@
       "14",
       "15"
     ],
-    "answer": "F",
-    "explanation": "F. To solve, you want to multiply each equation by a number so that one of the two variables ends up with the same coefficient in both equations. The easiest way to do so is to multiply every term in 3x+ y =  \u20133 by 4, and then subtract one equation from the other: Next, solve for x: \u20136  =  x Finally, plug \u20136 for xinto one of the original equations and solve: 3x+ y =  \u20133 3(\u20136) + y =  \u20133 \u201318 + y =  \u20133 y =  15 Now you know that x + y  =  \u20136 + 15  =  9."
+    "answer": "A",
+    "explanation": "A. To solve, you want to multiply each equation by a number so that one of the two variables ends up with the same coefficient in both equations. The easiest way to do so is to multiply every term in 3x+ y =  \u20133 by 4, and then subtract one equation from the other: Next, solve for x: \u20136  =  x Finally, plug \u20136 for xinto one of the original equations and solve: 3x+ y =  \u20133 3(\u20136) + y =  \u20133 \u201318 + y =  \u20133 y =  15 Now you know that x + y  =  \u20136 + 15  =  9."
   },
   {
     "id": "q24",
@@ -371,7 +371,7 @@
       "It increases by 2",
       "It increases by 4"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. You are given that x  =  2y + 3z -5. If the value of y decreases by 1, then the new value of y is y - 1; if the value of z increases by 2, then the new value of z is z + 2. Substitute these values into the original equation to see the effects of the changes on the value of x: Therefore, x now equals 2y + 3z - 1, which is 4 more than 2y + 3z - 5."
   },
   {
@@ -386,7 +386,7 @@
       "$7,560",
       "$10,500"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. To solve this problem, first set the total amount of the budget equal to b. Housing costs are equal to 30 percent of b, or .3b. Of this portion, 20 percent, or .2, goes toward rent. Therefore, rent, r, is equal to .2(.3b), or .06b. You are given that rent, r, equals $630, so now you can set up an equation and solve for b, as follows:"
   },
   {
@@ -416,7 +416,7 @@
       "I and II only",
       "I, II, and III"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "The correct answer is G. You are given that x \u2264 y and y \u2264 z. If x  =  y and y  =  z, then x  =  z could be true. Eliminate answer choices F, J, and K, which show that Roman Numeral I (x  =  z) is NOT true. If x < y and y < z, then x < z could be true. But x > z could not be true in either case. So only II CANNOT be true, answer choice G."
   },
   {
@@ -431,7 +431,7 @@
       "4x - 4y = 24",
       "-6x + 3y = -36"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "(K) \u20136x + 3y  =  \u201336 is (\u20133) times 2x \u2013 y  =  12. If an equation is a nonzero multiple of another equation, their graphs are equal. Another way would be to put 2x \u2013 y  =  12 in slope-intercept form y  =  2x \u2013 12. We now know the slope is 2 and the y-intercept is (\u201312). Then \u20136x + 3y  =  \u201336 ? 3y  =  6x \u2013 36 and y  =  2x \u2013 12."
   },
   {
@@ -476,7 +476,7 @@
       "5",
       "7"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. To solve this problem, first find the values of x for which g(x)  =  69 by solving the equation 69  =  3(x2 - 2), as follows: The possible values of 2x - 3 are therefore 7 or -13, of which 7 is the only available answer choice."
   },
   {
@@ -491,7 +491,7 @@
       "4a^2",
       "4a^2 - 4a + 2"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "The correct answer is G. This is a nested function. The key to solving this problem is to substitute the value of g(a) into f(a), as follows: f(g(a))  =  f(a2 + 1)f(a2 + 1)  =  2(a2 + 1)-1  =  2a2 + 2 - 1  =  2a2 + 1"
   },
   {
@@ -581,8 +581,8 @@
       "f(x) = |x\u2013 4| + 4",
       "f(x) = |x\u2013 4| \u2013 4"
     ],
-    "answer": "J",
-    "explanation": "J. The value of a linear function inside absolute value bars can never be less than 0. Thus, a function with a range of f(x) \u22654 takes this minimum value and adds 4 to it. Therefore, f(x)  =  |x\u2013 4| + 4 can never be less than 4, so the correct answer is Choice (J)."
+    "answer": "D",
+    "explanation": "D. The value of a linear function inside absolute value bars can never be less than 0. Thus, a function with a range of f(x) \u22654 takes this minimum value and adds 4 to it. Therefore, f(x)  =  |x\u2013 4| + 4 can never be less than 4, so the correct answer is Choice (J)."
   },
   {
     "id": "q40",
@@ -596,7 +596,7 @@
       "52",
       "136"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "(G) f(4)  =  \u20133(4)<sup>2</sup> + 4(4)  =  \u201348 + 16  =  \u201332."
   },
   {
@@ -611,7 +611,7 @@
       "25",
       "28"
     ],
-    "answer": "J",
+    "answer": "D",
     "explanation": "The correct answer is J. If a rectangular parking lot has a length, l, that is 3 feet longer than its width, w, then l  =  3 + w, or w  =  l - 3. The area of a rectangle is equal to its length times it width, or A  =  lw. Since the area of this parking lot is 550, lw  =  550. Substituting (l - 3) for To solve for l, factor the quadratic equation to get (l + 22)(l - 25)  =  0, making l  =  -22 or l  =  25. Since negative values for length do not make sense in this context, the length is 25."
   },
   {
@@ -641,8 +641,8 @@
       "(\u20139, 3)",
       "(11, 2)"
     ],
-    "answer": "G",
-    "explanation": "G. Solve the two equations, 3x+ 2y =  \u20132 and 5x\u2013 y =  14, as a system of equations. To do this, multiply the second equation by 2 and then add it to the first equation: Now solve for x: x =  2 Replace xwith 2 in either equation and solve for y: 3(2) + 2y =  \u20132 6 + 2y =  \u20132 2y =  \u20138 y =  \u20134 At the point of intersection, x =  2 and y =  \u20134, so this point is (2, \u20134)."
+    "answer": "B",
+    "explanation": "B. Solve the two equations, 3x+ 2y =  \u20132 and 5x\u2013 y =  14, as a system of equations. To do this, multiply the second equation by 2 and then add it to the first equation: Now solve for x: x =  2 Replace xwith 2 in either equation and solve for y: 3(2) + 2y =  \u20132 6 + 2y =  \u20132 2y =  \u20138 y =  \u20134 At the point of intersection, x =  2 and y =  \u20134, so this point is (2, \u20134)."
   },
   {
     "id": "q44",
@@ -656,7 +656,7 @@
       "30 ft.",
       "40 ft."
     ],
-    "answer": "H",
+    "answer": "C",
     "explanation": "(H) The 25-foot ladder makes the hypotenuse of a right triangle (see diagram) with a base of 15 feet. Using the Pythagorean Theorem to find the missing side b, we get (15)<sup>2</sup> + b2  =  252. Solving for b gives 225 + b2  =  625 \u2192 b2  =  400. Taking the square root of both sides yields b  =  20 ft. Also, 15, 20, 25 is a Pythagorean triple (3, 4, 5)."
   },
   {
@@ -716,7 +716,7 @@
       "(-2,-1)",
       "(-2,1)"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. To solve this problem it might be helpful to draw a picture like the one below. Since the figure is a square, the placement of the missing point becomes clear: the upper left corner. The point will share the same x-coordinate as (-2,-2) and the same y-coordinate as (2,1), making its coordinates (-2,1)."
   },
   {
@@ -806,8 +806,8 @@
       "212 feet",
       "260 feet"
     ],
-    "answer": "J",
-    "explanation": "J. The area of the field is 22,500 square feet, so plug this value into the formula for the area of a square to find the length of the side: So the side of the field measures 150 feet. The diagonal of a square is the hypotenuse of a 45-45-90 triangle, which has three sides in a ratio of . Thus, the length of this diagonal is . (You can also use the Pythagorean theorem to find this result.)"
+    "answer": "D",
+    "explanation": "D. The area of the field is 22,500 square feet, so plug this value into the formula for the area of a square to find the length of the side: So the side of the field measures 150 feet. The diagonal of a square is the hypotenuse of a 45-45-90 triangle, which has three sides in a ratio of . Thus, the length of this diagonal is . (You can also use the Pythagorean theorem to find this result.)"
   },
   {
     "id": "q55",
@@ -821,7 +821,7 @@
       "396",
       "Cannot be determined without knowing the exact placement of the pool."
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "The correct answer is G. Since the area of the square pool is given, you must find the area of the circle, with a radius of 10, and subtract the area of the pool. The area of a circle is equal to \u03c0r2, where r is the radius. The area of this circle is 102\u03c0  =  100\u03c0 \u2248 314 square feet. Thus the area of the enclosure is approximately 314 - 81  =  233 square feet."
   },
   {
@@ -851,7 +851,7 @@
       "8\u03c0m",
       "16\u03c0m"
     ],
-    "answer": "J",
+    "answer": "D",
     "explanation": "The correct answer is J. The number of miles a runner must travel in a 4-lap race where the course is a circle of radius m miles will be equal to 4 times the circumference of the circle. Since circumference is 2\u03c0r, where r is the radius, the circumference is 2\u03c0m. Since it is a 4-lap race, the total number of miles traveled is 4(2\u03c0m), or 8\u03c0m."
   },
   {
@@ -866,7 +866,7 @@
       "7x - 3y = 2",
       "8x - 2y = 7"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "(G) To write the equation of the line we use the formula y \u2013 y1  =  m(x \u2013 x1) where m is the slope of the line and (x1,y1) is any point on the line. First calculate m to get . Now, substitute m and point (2, 4) into the formula above to get y \u2013 4  =  4(x \u2013 2). Rewrite the equation in standard form to get y \u2013 4  =  4x \u2013 8 \u2192 4x \u2013 y  =  4."
   },
   {
@@ -911,8 +911,8 @@
       "40",
       "60"
     ],
-    "answer": "H",
-    "explanation": "H. To begin, plug x =  0 and y =  2 into the equation y =  axb+ c.Note that the first term drops out: 2  =  a(0)b+ c 2  =  c Now you can substitute 2 for cin the original equation, giving you y =  axb+ 2. Next, plug in x =  1 and y =  7. Notice that everything drops out except for the coefficient of the first term: 7  =  a(1)b+ 2 5  =  a You can now substitute 5 for ain the equation, giving you y =  5xb+ 2. Now plug in x =  2 and y =  42: 42  =  5(2)b+ 2 40  =  5(2)b 8  =  2b 23 =  2b 3  =  b Finally, you can see that abc  =  (5)(3)(2)  =  30."
+    "answer": "C",
+    "explanation": "C. To begin, plug x =  0 and y =  2 into the equation y =  axb+ c.Note that the first term drops out: 2  =  a(0)b+ c 2  =  c Now you can substitute 2 for cin the original equation, giving you y =  axb+ 2. Next, plug in x =  1 and y =  7. Notice that everything drops out except for the coefficient of the first term: 7  =  a(1)b+ 2 5  =  a You can now substitute 5 for ain the equation, giving you y =  5xb+ 2. Now plug in x =  2 and y =  42: 42  =  5(2)b+ 2 40  =  5(2)b 8  =  2b 23 =  2b 3  =  b Finally, you can see that abc  =  (5)(3)(2)  =  30."
   },
   {
     "id": "q62",
@@ -926,8 +926,8 @@
       "1,600",
       "2,000"
     ],
-    "answer": "H",
-    "explanation": "H. To begin, find the area of each of the two sections by multiplying the lengths of the sides: 30 feet \u00d740 feet  =  1,200 square feet 60 feet \u00d780 feet  =  4,800 square feet The total area that needs sod has an area of 1,200 + 4,800  =  6,000 square feet. Each individual square is 2 feet by 2 feet, so each has an area of 4 square feet. Because all the numbers are even, there will be no waste when the squares of sod are placed. Therefore, you just have to find the number of squares needed by dividing: 6,000 \u00f7 4  =  1,500"
+    "answer": "C",
+    "explanation": "C. To begin, find the area of each of the two sections by multiplying the lengths of the sides: 30 feet \u00d740 feet  =  1,200 square feet 60 feet \u00d780 feet  =  4,800 square feet The total area that needs sod has an area of 1,200 + 4,800  =  6,000 square feet. Each individual square is 2 feet by 2 feet, so each has an area of 4 square feet. Because all the numbers are even, there will be no waste when the squares of sod are placed. Therefore, you just have to find the number of squares needed by dividing: 6,000 \u00f7 4  =  1,500"
   },
   {
     "id": "q63",
@@ -941,8 +941,8 @@
       "360",
       "480"
     ],
-    "answer": "G",
-    "explanation": "G. The area of the park is 67,500 square feet. If you let wequal the width of the park, the length is 3w.Plug these numbers into the area formula for a rectangle and solve for w: If the width is 150 feet, the length is 150 \u00d73  =  450 feet. Plug these numbers into the formula for the perimeter of a rectangle: P =  2l+ 2w =  2(450) + 2(150)  =  900 + 300  =  1,200 The perimeter of the park is 1,200 feet. Jane ran at 10 feet per second, so she ran for 120 seconds (because 1,200 \u00f7 10  =  120)."
+    "answer": "B",
+    "explanation": "B. The area of the park is 67,500 square feet. If you let wequal the width of the park, the length is 3w.Plug these numbers into the area formula for a rectangle and solve for w: If the width is 150 feet, the length is 150 \u00d73  =  450 feet. Plug these numbers into the formula for the perimeter of a rectangle: P =  2l+ 2w =  2(450) + 2(150)  =  900 + 300  =  1,200 The perimeter of the park is 1,200 feet. Jane ran at 10 feet per second, so she ran for 120 seconds (because 1,200 \u00f7 10  =  120)."
   },
   {
     "id": "q64",
@@ -971,7 +971,7 @@
       "9",
       "11"
     ],
-    "answer": "H",
+    "answer": "C",
     "explanation": "The correct answer is H. To solve this problem, you need to recognize that the slope of the line is equal to 4. In the standard equation for a line, y  =  mx + b, m is equivalent to the slope. The slope is equal to the change in y-values over the change in x-values; set up the following equation to solve for t:"
   },
   {
@@ -1016,7 +1016,7 @@
       "1,300\u03c0",
       "2,600\u03c0"
     ],
-    "answer": "J",
+    "answer": "D",
     "explanation": "(J) To find the total distance traveled after 50 revolutions we find the circumference of the wheel and multiply that answer by 50. Calculating, we get C  =  \u03c0d  =  26\u03c0. Multiplying by 50 we get 26\u03c0 \u00b7 50  =  1,300\u03c0."
   },
   {
@@ -1031,7 +1031,7 @@
       "3^18",
       "3^64"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "(G) If a square has an area of 729, the length of a side is   =  27  =  33. The volume of a cube is s3, where s is the length of a side. Thus, in this problem V  =  (33)<sup>3</sup>  =  39."
   },
   {
@@ -1106,8 +1106,8 @@
       "98",
       "99"
     ],
-    "answer": "J",
-    "explanation": "J. Let x equal the score that Gerry received on each of his first two exams. Plug in his scores, the number of exams he took, and his average into the formula for the mean: Solve for xby first multiplying both sides of the equation by 5 to eliminate the fraction: 465  =  2x+ 269 196  =  2x 98  =  x"
+    "answer": "D",
+    "explanation": "D. Let x equal the score that Gerry received on each of his first two exams. Plug in his scores, the number of exams he took, and his average into the formula for the mean: Solve for xby first multiplying both sides of the equation by 5 to eliminate the fraction: 465  =  2x+ 269 196  =  2x 98  =  x"
   },
   {
     "id": "q75",
@@ -1121,7 +1121,7 @@
       "15, 30, 40",
       "90, 90, 90, 90, 90"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. Standard deviation is a measure of how spread out numbers are in a given data set, or how much the numbers in the data set deviate from the mean. Because the numbers in answer choice K are all the same number, the data set has the smallest standard deviation."
   },
   {
@@ -1196,8 +1196,8 @@
       "87",
       "88"
     ],
-    "answer": "H",
-    "explanation": "H. Let xbe Damien\u2019s score on the fourth day. So his four scores were 93, 92, 89, and x;his average was 90. Plug these numbers into the formula for the mean and simplify: Solve for x: 360  =  274 + x 86  =  x"
+    "answer": "C",
+    "explanation": "C. Let xbe Damien\u2019s score on the fourth day. So his four scores were 93, 92, 89, and x;his average was 90. Plug these numbers into the formula for the mean and simplify: Solve for x: 360  =  274 + x 86  =  x"
   },
   {
     "id": "q81",
@@ -1211,8 +1211,8 @@
       "179",
       "180"
     ],
-    "answer": "G",
-    "explanation": "G. Tara\u2019s scores for 3 games were 167, 178, and 186. To find the average, simply place these numbers into the formula for the mean:"
+    "answer": "B",
+    "explanation": "B. Tara\u2019s scores for 3 games were 167, 178, and 186. To find the average, simply place these numbers into the formula for the mean:"
   },
   {
     "id": "q82",
@@ -1256,8 +1256,8 @@
       "18",
       "20"
     ],
-    "answer": "J",
-    "explanation": "J. Let the two integers equal xand y,and then create the following equation and simplify: xy+ 4  =  40 xy =  36 So xand yare a pair of integers that equal 36. Try adding all possible combinations of two integers that multiply out to 36: 1 \u00d736  =  36 1 + 36  =  37 2 \u00d718  =  36 2 + 18  =  20 3 \u00d712  =  36 3 + 12  =  15 4 \u00d79  =  36 4 + 9  =  13 6 \u00d76  =  36 6 + 6  =  12 This list of sums includes 12, 13, 15, and 20, but not 18. Thus, no pair of integers both satisfies the original equation and adds up to 18."
+    "answer": "D",
+    "explanation": "D. Let the two integers equal xand y,and then create the following equation and simplify: xy+ 4  =  40 xy =  36 So xand yare a pair of integers that equal 36. Try adding all possible combinations of two integers that multiply out to 36: 1 \u00d736  =  36 1 + 36  =  37 2 \u00d718  =  36 2 + 18  =  20 3 \u00d712  =  36 3 + 12  =  15 4 \u00d79  =  36 4 + 9  =  13 6 \u00d76  =  36 6 + 6  =  12 This list of sums includes 12, 13, 15, and 20, but not 18. Thus, no pair of integers both satisfies the original equation and adds up to 18."
   },
   {
     "id": "q85",
@@ -1271,8 +1271,8 @@
       "144",
       "150"
     ],
-    "answer": "F",
-    "explanation": "F. Let aequal Alfred\u2019s number and rRani\u2019s. Then, translate the statements in the question into two equations as follows: 5a+ 2r =  300 2a+ 3r =  252 Multiply the first equation by 3 and the second equation by 2, and then subtract the second from the first: Solve for a: a =  36 Plug in 36 for ain either equation (the second equation looks easier), and then solve for r: 2(36) + 3r =  252 72 + 3r =  252 3r =  180 r =  60 Therefore, the sum of the two numbers is 36 + 60  =  96."
+    "answer": "A",
+    "explanation": "A. Let aequal Alfred\u2019s number and rRani\u2019s. Then, translate the statements in the question into two equations as follows: 5a+ 2r =  300 2a+ 3r =  252 Multiply the first equation by 3 and the second equation by 2, and then subtract the second from the first: Solve for a: a =  36 Plug in 36 for ain either equation (the second equation looks easier), and then solve for r: 2(36) + 3r =  252 72 + 3r =  252 3r =  180 r =  60 Therefore, the sum of the two numbers is 36 + 60  =  96."
   },
   {
     "id": "q86",
@@ -1316,8 +1316,8 @@
       "8",
       "10"
     ],
-    "answer": "G",
-    "explanation": "G. Start with the highest number in the answers and work your way down: The number 10 is a factor of 60 but not 64, so Choice (K) is wrong. The number 8 isn\u2019t a factor of 60, so Choice (J) is wrong. The number 6 is a factor of 60 but not 64, so Choice (H) is wrong. The number 4 is a factor of both 60 and 64, so the correct answer is Choice (G)."
+    "answer": "B",
+    "explanation": "B. Start with the highest number in the answers and work your way down: The number 10 is a factor of 60 but not 64, so Choice (K) is wrong. The number 8 isn\u2019t a factor of 60, so Choice (J) is wrong. The number 6 is a factor of 60 but not 64, so Choice (H) is wrong. The number 4 is a factor of both 60 and 64, so the correct answer is Choice (G)."
   },
   {
     "id": "q89",
@@ -1346,8 +1346,8 @@
       "40",
       "41"
     ],
-    "answer": "J",
-    "explanation": "J. Each number in the sequence is a bit higher than the one before it, so see how much needs to be added to each number to produce the rest. As you can see, if you add 4, then 5, then 6, and so forth, the numbers add up correctly: 1 (+ 4  =  ) 5 (+ 5  =  ) 10 (+ 6  =  ) 16 (+ 7  =  ) 23 (+ 8  =  ) 31 (+ 9  =  ) 40"
+    "answer": "D",
+    "explanation": "D. Each number in the sequence is a bit higher than the one before it, so see how much needs to be added to each number to produce the rest. As you can see, if you add 4, then 5, then 6, and so forth, the numbers add up correctly: 1 (+ 4  =  ) 5 (+ 5  =  ) 10 (+ 6  =  ) 16 (+ 7  =  ) 23 (+ 8  =  ) 31 (+ 9  =  ) 40"
   },
   {
     "id": "q91",
@@ -1361,8 +1361,8 @@
       "18",
       "20"
     ],
-    "answer": "F",
-    "explanation": "F. The greatest of the five possible answers is 20, so kis less than 20. Use trial and error to find the value of k: Factors of 5:1 5 Factors of 6:1 2 3 6 Factors of 7:1 7 Factors of 8:1 2 4 8 Factors of 9:1 3 9 Thus, k =  9, and the sum of the factors of kis 1 + 3 + 9  =  13."
+    "answer": "A",
+    "explanation": "A. The greatest of the five possible answers is 20, so kis less than 20. Use trial and error to find the value of k: Factors of 5:1 5 Factors of 6:1 2 3 6 Factors of 7:1 7 Factors of 8:1 2 4 8 Factors of 9:1 3 9 Thus, k =  9, and the sum of the factors of kis 1 + 3 + 9  =  13."
   },
   {
     "id": "q92",
@@ -1421,7 +1421,7 @@
       "15",
       "45"
     ],
-    "answer": "F",
+    "answer": "A",
     "explanation": "The correct answer is F. One way to solve this problem is to recognize that ab2 is a common factor of a2b2 and ab3. Therefore, it must also be a factor of 45, which can be factored as 5 \u00d7 32. Now you can see that b could be 3, and since there can only be one correct answer, F must be it. If you test a  =  5 and b  =  3, you see that the greatest common factor of 52 \u00d7 32 and 5 \u00d7 33 is 5 \u00d7 32, which equals 45."
   },
   {
@@ -1436,7 +1436,7 @@
       "12m^2np^5",
       "72m^2n"
     ],
-    "answer": "H",
+    "answer": "C",
     "explanation": "(H) To find the greatest common factor of two numbers, first find the largest number that divides into both 24 and 36. Testing various numbers gives 12 as the GCF. To find the GCF of two like variables, always take the smallest power. The GCF of m4 and m2 is m2 because it is the smaller power. Doing this for n and p as well gives the answer 12m2n."
   },
   {
@@ -1451,7 +1451,7 @@
       "-10",
       "-12"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "The correct answer is K. The smallest possible value will occur when it is negative. A negative product will result only when one of the numbers is positive and one is negative. The possible pairs are then -1 and 6, -2 and 5, -3 and 4, -4 and 3, - 5 and 2, and -6 and 1. Of these pairs, the smallest product is (-3)(4)  =  (-4)(3), or -12."
   },
   {
@@ -1466,7 +1466,7 @@
       "If n is even, p is odd",
       "If p is odd, n is odd"
     ],
-    "answer": "J",
+    "answer": "D",
     "explanation": "The correct answer is J. You are given that m + n is even and the value of (m + n)<sup>2</sup> is also even. However, because (m + n)<sup>2</sup> + n + p is odd, the sum n + p must be odd. A sum of two positive integers is odd only when one is even and one is odd. Therefore, it must be true that if n is even, p is odd."
   },
   {
@@ -1481,7 +1481,7 @@
       "6x^3y^3",
       "12x^4y^4"
     ],
-    "answer": "G",
+    "answer": "B",
     "explanation": "The correct answer is G. An efficient way to solve this problem is to expand the answer choices using the Distributive Property. F.  6x3y3(x + y)  =  6x4y3 + 6x3y4; this is not equivalent to 6x3y + 6xy3. G.  6xy(x2 + y2)  =  6x3y + 6xy3, so answer choice G is correct."
   },
   {
@@ -1541,8 +1541,8 @@
       "between 100,000 and 1,000,000",
       "more than 1,000,000"
     ],
-    "answer": "H",
-    "explanation": "H. The first character of the password can be any letter or number, so Eloise has ten options. Her second choice must be from the set (letter or number) not yet used, so she has five options. Choice 3 is from the same set as Choice 1, and she has four options left. Choice 4 is the second item from the same set as Choice 2, so she has four options. Choices 5 and 6 are from different sets, each with three options; Choices 7 and 8 are from different sets, each with two options; Choices 9 and 10 are from different sets, each with only one option remaining. You can see this information in the following chart: 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 10 5 4 4 3 3 2 2 1 1 To find the total number of possible passwords, multiply these numbers together: 10 \u00d75 \u00d74 \u00d74 \u00d73 \u00d73 \u00d72 \u00d72 \u00d71 \u00d71  =  28,800"
+    "answer": "C",
+    "explanation": "C. The first character of the password can be any letter or number, so Eloise has ten options. Her second choice must be from the set (letter or number) not yet used, so she has five options. Choice 3 is from the same set as Choice 1, and she has four options left. Choice 4 is the second item from the same set as Choice 2, so she has four options. Choices 5 and 6 are from different sets, each with three options; Choices 7 and 8 are from different sets, each with two options; Choices 9 and 10 are from different sets, each with only one option remaining. You can see this information in the following chart: 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 10 5 4 4 3 3 2 2 1 1 To find the total number of possible passwords, multiply these numbers together: 10 \u00d75 \u00d74 \u00d74 \u00d73 \u00d73 \u00d72 \u00d72 \u00d71 \u00d71  =  28,800"
   },
   {
     "id": "q104",
@@ -1586,7 +1586,7 @@
       "4",
       "6"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "(K) This problem is an example of linear programming. However, we do not have to actually do linear programming. All we need to do is write 4 ordered pairs using combinations of smallest and largest possible values of x with smallest and largest possible values of y. These 4 ordered pairs are (\u20132, \u20133), (\u20132, 3), (5, \u20133), and (5, 3). Then evaluate (x \u2013 y) for each. We get \u20132 \u2013 (\u20133)  =  1, \u20132 \u20133  =  5, 5 \u2013 (\u20133)  =  8, and 5 \u2013 3  =  2. The largest of these is 8, which is the maximum possible value."
   },
   {
@@ -1601,8 +1601,8 @@
       "65",
       "72"
     ],
-    "answer": "J",
-    "explanation": "J. The sequence includes all multiples of 3, including 57 and 72, so Choices (H) and (K) are ruled out. The sequence also includes every number that\u2019s 1 added to a multiple of 3, which includes 34 (33 + 1) and 43 (42 + 1), so Choices (F) and (G) are ruled out. By the process of elimination, Choice (J) is the correct answer."
+    "answer": "D",
+    "explanation": "D. The sequence includes all multiples of 3, including 57 and 72, so Choices (H) and (K) are ruled out. The sequence also includes every number that\u2019s 1 added to a multiple of 3, which includes 34 (33 + 1) and 43 (42 + 1), so Choices (F) and (G) are ruled out. By the process of elimination, Choice (J) is the correct answer."
   },
   {
     "id": "q108",
@@ -1631,8 +1631,8 @@
       "4y2",
       "4xy"
     ],
-    "answer": "F",
-    "explanation": "F. To begin, find the greatest common factors (GCF) of the coefficient, the x,and the yfor the expression 4x2y4\u2013 12x3y2\u2013 8xy3: The GCF of 4, 12, and 8 is 4. The GCF of x2, x3, and xis x. The GCF of y4, y2, and y3is y2. Thus, 2x2isn\u2019t a factor of 4xy2."
+    "answer": "A",
+    "explanation": "A. To begin, find the greatest common factors (GCF) of the coefficient, the x,and the yfor the expression 4x2y4\u2013 12x3y2\u2013 8xy3: The GCF of 4, 12, and 8 is 4. The GCF of x2, x3, and xis x. The GCF of y4, y2, and y3is y2. Thus, 2x2isn\u2019t a factor of 4xy2."
   },
   {
     "id": "q110",
@@ -1646,8 +1646,8 @@
       "36",
       "54"
     ],
-    "answer": "G",
-    "explanation": "G.Begin by listing the factors of 75: Factors of 75:1 3 5 15 25 75 Thus, m and n could be any of these six values. A bit of trial and error working with these numbers reveals that 3 + 15  =  18."
+    "answer": "B",
+    "explanation": "B.Begin by listing the factors of 75: Factors of 75:1 3 5 15 25 75 Thus, m and n could be any of these six values. A bit of trial and error working with these numbers reveals that 3 + 15  =  18."
   },
   {
     "id": "q111",
@@ -1661,7 +1661,7 @@
       "4x^2 + 6xy + 6y^2",
       "4x^2 + 12xy + 9y^2"
     ],
-    "answer": "K",
+    "answer": "E",
     "explanation": "(K) (2x + 3y)<sup>2</sup> means (2x + 3y)(2x + 3y)  =  2x(2x) + 2x(3y) + 3y(2x) + (3y)(3y). This simplifies to 4x2 + 6xy + 6xy + 9y2 and finally to 4x2 + 12xy + 9y2."
   },
   {
