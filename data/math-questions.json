@@ -12,7 +12,7 @@
       "No solutions are possible."
     ],
     "answer": "D",
-    "explanation": "D. Begin by treating the inequality x2\u2013 x\u2013 2 > 0 as if it were an equation. Factor to find the zeros: x2\u2013 x\u2013 2  =  0 (x+ 1)(x\u2013 2)  =  0 x =  \u20131 and x =  2 The graph of this function is a parabola that crosses the x-axis at \u20131 and 2. This graph is concave up because the coefficient of the x2term (that is, a) is positive. The parabola dips below the x-axis when \u20131 < x < 2, so these values do not satisfy the equation. Therefore, the correct answer is Choice (J). (If you doubt this answer, note that when x =  0, x2\u2013 x\u2013 2  =  \u20132, which is less than 0. So 0 is notin the solution set.)"
+    "explanation": "D. Begin by treating the inequality x2\u2013 x\u2013 2 > 0 as if it were an equation. Factor to find the zeros: x2\u2013 x\u2013 2  =  0 (x+ 1)(x\u2013 2)  =  0 x =  \u20131 and x =  2 The graph of this function is a parabola that crosses the x-axis at \u20131 and 2. This graph is concave up because the coefficient of the x2term (that is, a) is positive. The parabola dips below the x-axis when \u20131 < x < 2, so these values do not satisfy the equation. Therefore, the correct answer is Choice (D). (If you doubt this answer, note that when x =  0, x2\u2013 x\u2013 2  =  \u20132, which is less than 0. So 0 is notin the solution set.)"
   },
   {
     "id": "q2",
@@ -42,7 +42,7 @@
       "40"
     ],
     "answer": "B",
-    "explanation": "The correct answer is G. The easiest way to solve this problem is to draw a picture similar to the one below. Since the route heads straight north from Hermansville for 120 miles to Jamestown, and then straight west for 80 miles to Melville, the turn at Jamestown creates a right angle. If a straight, flat road existed between Hermansville and Melville, it would form the hypotenuse of a right triangle with legs 80 and 120. Using the Pythagorean Theorem (c2  =  a2 + b2), you can see that the distance of this straight route from Hermansville to Melville would be:"
+    "explanation": "The correct answer is B. The easiest way to solve this problem is to draw a picture similar to the one below. Since the route heads straight north from Hermansville for 120 miles to Jamestown, and then straight west for 80 miles to Melville, the turn at Jamestown creates a right angle. If a straight, flat road existed between Hermansville and Melville, it would form the hypotenuse of a right triangle with legs 80 and 120. Using the Pythagorean Theorem (c2  =  a2 + b2), you can see that the distance of this straight route from Hermansville to Melville would be:"
   },
   {
     "id": "q4",
@@ -57,7 +57,7 @@
       "-81"
     ],
     "answer": "A",
-    "explanation": "The correct answer is F. To find (a - b)<sup>4</sup> given b  =  a + 3, substitute a + 3 for b, as follows: If you get stuck on this one, you can try choosing a specific value for a, such as 2. Then b  =  5 and (a - b)<sup>4</sup>  =  (2 - 5)<sup>4</sup>  =  81. If you selected answer choice K, you might have gotten -3 for (a - b), but solved -(34) instead of (- 3)4, thus arriving at an answer of -81. Remember that when you have an even numbered exponent, you can eliminate negative answer choices."
+    "explanation": "The correct answer is A. To find (a - b)<sup>4</sup> given b  =  a + 3, substitute a + 3 for b, as follows: If you get stuck on this one, you can try choosing a specific value for a, such as 2. Then b  =  5 and (a - b)<sup>4</sup>  =  (2 - 5)<sup>4</sup>  =  81. If you selected answer choice K, you might have gotten -3 for (a - b), but solved -(34) instead of (- 3)4, thus arriving at an answer of -81. Remember that when you have an even numbered exponent, you can eliminate negative answer choices."
   },
   {
     "id": "q5",
@@ -132,7 +132,7 @@
       "3m^3 - 3mn + m^2n - n^2"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. Since this problem requires you to multiply two binomials, you can utilize the FOIL (First, Outside, Inside, Last) method to multiply the expressions. First: (3m)(m2)  =  3m3 Outside: (3m)(-n)  =  -3mn Inside: (n)(m2)  =  m2n Last: (n)(-n)  =  -n2 Finally, add all these terms up to come up with your final answer. (3m + n)(m2 - n)  =  3m3 - 3mn + m2n -n2."
+    "explanation": "The correct answer is E. Since this problem requires you to multiply two binomials, you can utilize the FOIL (First, Outside, Inside, Last) method to multiply the expressions. First: (3m)(m2)  =  3m3 Outside: (3m)(-n)  =  -3mn Inside: (n)(m2)  =  m2n Last: (n)(-n)  =  -n2 Finally, add all these terms up to come up with your final answer. (3m + n)(m2 - n)  =  3m3 - 3mn + m2n -n2."
   },
   {
     "id": "q10",
@@ -147,7 +147,7 @@
       "120"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. Think of each shift as a spot to be filled: __\u00d7__\u00d7__\u00d7__\u00d7__. In each spot there are only a certain number of available workers. For example, the first spot can have any of the 5 volunteers working, leaving 4 possible workers for the next shift, and so on. Therefore, the number of possible arrangements of volunteers is 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1  =  5!, or 120."
+    "explanation": "The correct answer is E. Think of each shift as a spot to be filled: __\u00d7__\u00d7__\u00d7__\u00d7__. In each spot there are only a certain number of available workers. For example, the first spot can have any of the 5 volunteers working, leaving 4 possible workers for the next shift, and so on. Therefore, the number of possible arrangements of volunteers is 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1  =  5!, or 120."
   },
   {
     "id": "q11",
@@ -222,7 +222,7 @@
       "$143.60"
     ],
     "answer": "D",
-    "explanation": "The correct answer is J. You are given that a computer repair person charges $50.00 per hour, plus an additional mileage fee which varies directly with the square root of the number of miles traveled. Therefore, the total fee can be expressed as , where h is the number of hours worked, m is the number of miles traveled, and k is some constant. Since one hour plus 25 miles traveled costs $140, . Since 140  =  50 + 5k, k  =  18. The total amount charged for one hour plus 36 miles traveled is ."
+    "explanation": "The correct answer is D. You are given that a computer repair person charges $50.00 per hour, plus an additional mileage fee which varies directly with the square root of the number of miles traveled. Therefore, the total fee can be expressed as , where h is the number of hours worked, m is the number of miles traveled, and k is some constant. Since one hour plus 25 miles traveled costs $140, . Since 140  =  50 + 5k, k  =  18. The total amount charged for one hour plus 36 miles traveled is ."
   },
   {
     "id": "q16",
@@ -237,7 +237,7 @@
       "40 \u00d7 39 \u00d7 38 \u00d7 37"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. To solve this problem, multiply the number of possibilities in each officer position. Since the league selects its 4 officers by first selecting the president, then the vice president, then the secretary, then the treasurer, there are 40 possibilities for president, 39 possibilities for vice president, 38 possibilities for secretary, and 37 possibilities for treasurer. The total number of different possibilities for the election is therefore 40 \u00d7 39 \u00d7 38 \u00d7 37."
+    "explanation": "The correct answer is E. To solve this problem, multiply the number of possibilities in each officer position. Since the league selects its 4 officers by first selecting the president, then the vice president, then the secretary, then the treasurer, there are 40 possibilities for president, 39 possibilities for vice president, 38 possibilities for secretary, and 37 possibilities for treasurer. The total number of different possibilities for the election is therefore 40 \u00d7 39 \u00d7 38 \u00d7 37."
   },
   {
     "id": "q17",
@@ -267,7 +267,7 @@
       "$19.50"
     ],
     "answer": "C",
-    "explanation": "The correct answer is H. To solve this problem, recognize that the $39 price of the sneakers is 30 percent more than the amount it costs the store to purchase one pair of the sneakers. This can be represented as 130%, or 1.3. Thus, the price that the store pays for the sneakers is $39/1.3, or $30. At the end of the year sales associates get 20% off of this $30 price, therefore paying 80% of the price the shoe store pays. The cost to the employees is $30 \u00d7 0.80, or $24."
+    "explanation": "The correct answer is C. To solve this problem, recognize that the $39 price of the sneakers is 30 percent more than the amount it costs the store to purchase one pair of the sneakers. This can be represented as 130%, or 1.3. Thus, the price that the store pays for the sneakers is $39/1.3, or $30. At the end of the year sales associates get 20% off of this $30 price, therefore paying 80% of the price the shoe store pays. The cost to the employees is $30 \u00d7 0.80, or $24."
   },
   {
     "id": "q19",
@@ -372,7 +372,7 @@
       "It increases by 4"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. You are given that x  =  2y + 3z -5. If the value of y decreases by 1, then the new value of y is y - 1; if the value of z increases by 2, then the new value of z is z + 2. Substitute these values into the original equation to see the effects of the changes on the value of x: Therefore, x now equals 2y + 3z - 1, which is 4 more than 2y + 3z - 5."
+    "explanation": "The correct answer is E. You are given that x  =  2y + 3z -5. If the value of y decreases by 1, then the new value of y is y - 1; if the value of z increases by 2, then the new value of z is z + 2. Substitute these values into the original equation to see the effects of the changes on the value of x: Therefore, x now equals 2y + 3z - 1, which is 4 more than 2y + 3z - 5."
   },
   {
     "id": "q26",
@@ -387,7 +387,7 @@
       "$10,500"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. To solve this problem, first set the total amount of the budget equal to b. Housing costs are equal to 30 percent of b, or .3b. Of this portion, 20 percent, or .2, goes toward rent. Therefore, rent, r, is equal to .2(.3b), or .06b. You are given that rent, r, equals $630, so now you can set up an equation and solve for b, as follows:"
+    "explanation": "The correct answer is E. To solve this problem, first set the total amount of the budget equal to b. Housing costs are equal to 30 percent of b, or .3b. Of this portion, 20 percent, or .2, goes toward rent. Therefore, rent, r, is equal to .2(.3b), or .06b. You are given that rent, r, equals $630, so now you can set up an equation and solve for b, as follows:"
   },
   {
     "id": "q27",
@@ -417,7 +417,7 @@
       "I, II, and III"
     ],
     "answer": "B",
-    "explanation": "The correct answer is G. You are given that x \u2264 y and y \u2264 z. If x  =  y and y  =  z, then x  =  z could be true. Eliminate answer choices F, J, and K, which show that Roman Numeral I (x  =  z) is NOT true. If x < y and y < z, then x < z could be true. But x > z could not be true in either case. So only II CANNOT be true, answer choice G."
+    "explanation": "The correct answer is B. You are given that x \u2264 y and y \u2264 z. If x  =  y and y  =  z, then x  =  z could be true. Eliminate answer choices F, J, and K, which show that Roman Numeral I (x  =  z) is NOT true. If x < y and y < z, then x < z could be true. But x > z could not be true in either case. So only II CANNOT be true, answer choice G."
   },
   {
     "id": "q29",
@@ -477,7 +477,7 @@
       "7"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. To solve this problem, first find the values of x for which g(x)  =  69 by solving the equation 69  =  3(x2 - 2), as follows: The possible values of 2x - 3 are therefore 7 or -13, of which 7 is the only available answer choice."
+    "explanation": "The correct answer is E. To solve this problem, first find the values of x for which g(x)  =  69 by solving the equation 69  =  3(x2 - 2), as follows: The possible values of 2x - 3 are therefore 7 or -13, of which 7 is the only available answer choice."
   },
   {
     "id": "q33",
@@ -492,7 +492,7 @@
       "4a^2 - 4a + 2"
     ],
     "answer": "B",
-    "explanation": "The correct answer is G. This is a nested function. The key to solving this problem is to substitute the value of g(a) into f(a), as follows: f(g(a))  =  f(a2 + 1)f(a2 + 1)  =  2(a2 + 1)-1  =  2a2 + 2 - 1  =  2a2 + 1"
+    "explanation": "The correct answer is B. This is a nested function. The key to solving this problem is to substitute the value of g(a) into f(a), as follows: f(g(a))  =  f(a2 + 1)f(a2 + 1)  =  2(a2 + 1)-1  =  2a2 + 2 - 1  =  2a2 + 1"
   },
   {
     "id": "q34",
@@ -582,7 +582,7 @@
       "f(x) = |x\u2013 4| \u2013 4"
     ],
     "answer": "D",
-    "explanation": "D. The value of a linear function inside absolute value bars can never be less than 0. Thus, a function with a range of f(x) \u22654 takes this minimum value and adds 4 to it. Therefore, f(x)  =  |x\u2013 4| + 4 can never be less than 4, so the correct answer is Choice (J)."
+    "explanation": "D. The value of a linear function inside absolute value bars can never be less than 0. Thus, a function with a range of f(x) \u22654 takes this minimum value and adds 4 to it. Therefore, f(x)  =  |x\u2013 4| + 4 can never be less than 4, so the correct answer is Choice (D)."
   },
   {
     "id": "q40",
@@ -612,7 +612,7 @@
       "28"
     ],
     "answer": "D",
-    "explanation": "The correct answer is J. If a rectangular parking lot has a length, l, that is 3 feet longer than its width, w, then l  =  3 + w, or w  =  l - 3. The area of a rectangle is equal to its length times it width, or A  =  lw. Since the area of this parking lot is 550, lw  =  550. Substituting (l - 3) for To solve for l, factor the quadratic equation to get (l + 22)(l - 25)  =  0, making l  =  -22 or l  =  25. Since negative values for length do not make sense in this context, the length is 25."
+    "explanation": "The correct answer is D. If a rectangular parking lot has a length, l, that is 3 feet longer than its width, w, then l  =  3 + w, or w  =  l - 3. The area of a rectangle is equal to its length times it width, or A  =  lw. Since the area of this parking lot is 550, lw  =  550. Substituting (l - 3) for To solve for l, factor the quadratic equation to get (l + 22)(l - 25)  =  0, making l  =  -22 or l  =  25. Since negative values for length do not make sense in this context, the length is 25."
   },
   {
     "id": "q42",
@@ -717,7 +717,7 @@
       "(-2,1)"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. To solve this problem it might be helpful to draw a picture like the one below. Since the figure is a square, the placement of the missing point becomes clear: the upper left corner. The point will share the same x-coordinate as (-2,-2) and the same y-coordinate as (2,1), making its coordinates (-2,1)."
+    "explanation": "The correct answer is E. To solve this problem it might be helpful to draw a picture like the one below. Since the figure is a square, the placement of the missing point becomes clear: the upper left corner. The point will share the same x-coordinate as (-2,-2) and the same y-coordinate as (2,1), making its coordinates (-2,1)."
   },
   {
     "id": "q49",
@@ -822,7 +822,7 @@
       "Cannot be determined without knowing the exact placement of the pool."
     ],
     "answer": "B",
-    "explanation": "The correct answer is G. Since the area of the square pool is given, you must find the area of the circle, with a radius of 10, and subtract the area of the pool. The area of a circle is equal to \u03c0r2, where r is the radius. The area of this circle is 102\u03c0  =  100\u03c0 \u2248 314 square feet. Thus the area of the enclosure is approximately 314 - 81  =  233 square feet."
+    "explanation": "The correct answer is B. Since the area of the square pool is given, you must find the area of the circle, with a radius of 10, and subtract the area of the pool. The area of a circle is equal to \u03c0r2, where r is the radius. The area of this circle is 102\u03c0  =  100\u03c0 \u2248 314 square feet. Thus the area of the enclosure is approximately 314 - 81  =  233 square feet."
   },
   {
     "id": "q56",
@@ -852,7 +852,7 @@
       "16\u03c0m"
     ],
     "answer": "D",
-    "explanation": "The correct answer is J. The number of miles a runner must travel in a 4-lap race where the course is a circle of radius m miles will be equal to 4 times the circumference of the circle. Since circumference is 2\u03c0r, where r is the radius, the circumference is 2\u03c0m. Since it is a 4-lap race, the total number of miles traveled is 4(2\u03c0m), or 8\u03c0m."
+    "explanation": "The correct answer is D. The number of miles a runner must travel in a 4-lap race where the course is a circle of radius m miles will be equal to 4 times the circumference of the circle. Since circumference is 2\u03c0r, where r is the radius, the circumference is 2\u03c0m. Since it is a 4-lap race, the total number of miles traveled is 4(2\u03c0m), or 8\u03c0m."
   },
   {
     "id": "q58",
@@ -972,7 +972,7 @@
       "11"
     ],
     "answer": "C",
-    "explanation": "The correct answer is H. To solve this problem, you need to recognize that the slope of the line is equal to 4. In the standard equation for a line, y  =  mx + b, m is equivalent to the slope. The slope is equal to the change in y-values over the change in x-values; set up the following equation to solve for t:"
+    "explanation": "The correct answer is C. To solve this problem, you need to recognize that the slope of the line is equal to 4. In the standard equation for a line, y  =  mx + b, m is equivalent to the slope. The slope is equal to the change in y-values over the change in x-values; set up the following equation to solve for t:"
   },
   {
     "id": "q66",
@@ -1122,7 +1122,7 @@
       "90, 90, 90, 90, 90"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. Standard deviation is a measure of how spread out numbers are in a given data set, or how much the numbers in the data set deviate from the mean. Because the numbers in answer choice K are all the same number, the data set has the smallest standard deviation."
+    "explanation": "The correct answer is E. Standard deviation is a measure of how spread out numbers are in a given data set, or how much the numbers in the data set deviate from the mean. Because the numbers in answer choice K are all the same number, the data set has the smallest standard deviation."
   },
   {
     "id": "q76",
@@ -1317,7 +1317,7 @@
       "10"
     ],
     "answer": "B",
-    "explanation": "B. Start with the highest number in the answers and work your way down: The number 10 is a factor of 60 but not 64, so Choice (K) is wrong. The number 8 isn\u2019t a factor of 60, so Choice (J) is wrong. The number 6 is a factor of 60 but not 64, so Choice (H) is wrong. The number 4 is a factor of both 60 and 64, so the correct answer is Choice (G)."
+    "explanation": "B. Start with the highest number in the answers and work your way down: The number 10 is a factor of 60 but not 64, so Choice (E) is wrong. The number 8 isn\u2019t a factor of 60, so Choice (D) is wrong. The number 6 is a factor of 60 but not 64, so Choice (C) is wrong. The number 4 is a factor of both 60 and 64, so the correct answer is Choice (B)."
   },
   {
     "id": "q89",
@@ -1422,7 +1422,7 @@
       "45"
     ],
     "answer": "A",
-    "explanation": "The correct answer is F. One way to solve this problem is to recognize that ab2 is a common factor of a2b2 and ab3. Therefore, it must also be a factor of 45, which can be factored as 5 \u00d7 32. Now you can see that b could be 3, and since there can only be one correct answer, F must be it. If you test a  =  5 and b  =  3, you see that the greatest common factor of 52 \u00d7 32 and 5 \u00d7 33 is 5 \u00d7 32, which equals 45."
+    "explanation": "The correct answer is A. One way to solve this problem is to recognize that ab2 is a common factor of a2b2 and ab3. Therefore, it must also be a factor of 45, which can be factored as 5 \u00d7 32. Now you can see that b could be 3, and since there can only be one correct answer, F must be it. If you test a  =  5 and b  =  3, you see that the greatest common factor of 52 \u00d7 32 and 5 \u00d7 33 is 5 \u00d7 32, which equals 45."
   },
   {
     "id": "q96",
@@ -1452,7 +1452,7 @@
       "-12"
     ],
     "answer": "E",
-    "explanation": "The correct answer is K. The smallest possible value will occur when it is negative. A negative product will result only when one of the numbers is positive and one is negative. The possible pairs are then -1 and 6, -2 and 5, -3 and 4, -4 and 3, - 5 and 2, and -6 and 1. Of these pairs, the smallest product is (-3)(4)  =  (-4)(3), or -12."
+    "explanation": "The correct answer is E. The smallest possible value will occur when it is negative. A negative product will result only when one of the numbers is positive and one is negative. The possible pairs are then -1 and 6, -2 and 5, -3 and 4, -4 and 3, - 5 and 2, and -6 and 1. Of these pairs, the smallest product is (-3)(4)  =  (-4)(3), or -12."
   },
   {
     "id": "q98",
@@ -1467,7 +1467,7 @@
       "If p is odd, n is odd"
     ],
     "answer": "D",
-    "explanation": "The correct answer is J. You are given that m + n is even and the value of (m + n)<sup>2</sup> is also even. However, because (m + n)<sup>2</sup> + n + p is odd, the sum n + p must be odd. A sum of two positive integers is odd only when one is even and one is odd. Therefore, it must be true that if n is even, p is odd."
+    "explanation": "The correct answer is D. You are given that m + n is even and the value of (m + n)<sup>2</sup> is also even. However, because (m + n)<sup>2</sup> + n + p is odd, the sum n + p must be odd. A sum of two positive integers is odd only when one is even and one is odd. Therefore, it must be true that if n is even, p is odd."
   },
   {
     "id": "q99",
@@ -1482,7 +1482,7 @@
       "12x^4y^4"
     ],
     "answer": "B",
-    "explanation": "The correct answer is G. An efficient way to solve this problem is to expand the answer choices using the Distributive Property. F.  6x3y3(x + y)  =  6x4y3 + 6x3y4; this is not equivalent to 6x3y + 6xy3. G.  6xy(x2 + y2)  =  6x3y + 6xy3, so answer choice G is correct."
+    "explanation": "The correct answer is B. An efficient way to solve this problem is to expand the answer choices using the Distributive Property. F.  6x3y3(x + y)  =  6x4y3 + 6x3y4; this is not equivalent to 6x3y + 6xy3. G.  6xy(x2 + y2)  =  6x3y + 6xy3, so answer choice G is correct."
   },
   {
     "id": "q100",
@@ -1602,7 +1602,7 @@
       "72"
     ],
     "answer": "D",
-    "explanation": "D. The sequence includes all multiples of 3, including 57 and 72, so Choices (H) and (K) are ruled out. The sequence also includes every number that\u2019s 1 added to a multiple of 3, which includes 34 (33 + 1) and 43 (42 + 1), so Choices (F) and (G) are ruled out. By the process of elimination, Choice (J) is the correct answer."
+    "explanation": "D. The sequence includes all multiples of 3, including 57 and 72, so Choices (H) and (K) are ruled out. The sequence also includes every number that\u2019s 1 added to a multiple of 3, which includes 34 (33 + 1) and 43 (42 + 1), so Choices (F) and (G) are ruled out. By the process of elimination, Choice (D) is the correct answer."
   },
   {
     "id": "q108",
